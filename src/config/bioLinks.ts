@@ -23,35 +23,32 @@ export type BioApp = {
   line: string;
   detail: string;
   logo: string;
-  theme: "dark" | "light";
+  /** Card fill. Both stay saturated so neither app reads as the secondary choice. */
+  color: string;
   ios: string;
-  /** `null` until a real Google Play URL is known. The button stays visible and does not navigate. */
-  android: string | null;
+  /** No Google Play listing. The page does not offer an Android button. */
+  android: null;
 };
 
 export const BIO_APPS: BioApp[] = [
-  {
-    id: "truth",
-    name: "Vérité ou Vérité",
-    line: "Des questions pour une soirée entre amis.",
-    detail: "Un téléphone, tout le groupe.",
-    logo: "/images/vérité-logo.svg",
-    theme: "dark",
-    ios: "https://apps.apple.com/fr/app/v%C3%A9rit%C3%A9-ou-v%C3%A9rit%C3%A9/id6480046704",
-    // TODO: Google Play — aucune fiche TAAB trouvée (novembre 2026).
-    // Remplacer null par https://play.google.com/store/apps/details?id=...
-    android: null,
-  },
   {
     id: "bae",
     name: "Bae",
     line: "Le jeu de couple.",
     detail: "Des questions pour se redécouvrir à deux.",
     logo: "/images/bae-logo.svg",
-    theme: "light",
+    color: "#D3223E",
     ios: "https://apps.apple.com/fr/app/bae-jeu-de-couple/id1574150149",
-    // TODO: Google Play — package Android com.bae_app.app, mais
-    // https://play.google.com/store/apps/details?id=com.bae_app.app répond 404.
+    android: null,
+  },
+  {
+    id: "truth",
+    name: "Vérité ou Vérité",
+    line: "Des questions pour une soirée entre amis.",
+    detail: "Un téléphone, tout le groupe.",
+    logo: "/images/vérité-logo.svg",
+    color: "#14163F",
+    ios: "https://apps.apple.com/fr/app/v%C3%A9rit%C3%A9-ou-v%C3%A9rit%C3%A9/id6480046704",
     android: null,
   },
 ];
