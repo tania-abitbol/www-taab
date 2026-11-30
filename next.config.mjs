@@ -30,6 +30,13 @@ const nextConfig = {
         ],
       },
       {
+        source: "/liens",
+        headers: [
+          { key: "Cache-Control", value: "private, no-store" },
+          { key: "Netlify-CDN-Cache-Control", value: "no-store" },
+        ],
+      },
+      {
         source: "/go",
         headers: [
           { key: "Cache-Control", value: "private, no-store" },
