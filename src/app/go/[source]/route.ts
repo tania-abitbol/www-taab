@@ -22,7 +22,7 @@ const redirect = async (request: Request, source: PlatformSource, count: boolean
   const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
   setSourceCookie(response, source);
   if (counted) setSeenCookie(response, source);
-  response.headers.set("x-bio-method", request.method);
+  response.headers.set("x-bio-probe", [...request.headers.keys()].sort().join(","));
   return noStore(response);
 };
 
@@ -30,12 +30,17 @@ export async function HEAD(request: Request, context: { params: { source: string
   if (!isPlatformSource(context.params.source)) return new NextResponse(null, { status: 404 });
   const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
   setSourceCookie(response, context.params.source);
-  response.headers.set("x-bio-method", request.method);
+  response.headers.set("x-bio-probe", `head:${[...request.headers.keys()].sort().join(",")}`);
   return noStore(response);
 }
 
 export async function GET(request: Request, { params }: { params: { source: string } }) {
   if (!isPlatformSource(params.source)) return new NextResponse("Introuvable", { status: 404 });
+  if (new URL(request.url).searchParams.get("probe") === "1") {
+    const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
+    response.headers.set("x-bio-probe", [...request.headers.keys()].sort().join(","));
+    return noStore(response);
+  }
   const source = params.source;
   const count = shouldCountVisit({
     method: request.method,
