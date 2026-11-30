@@ -22,6 +22,7 @@ const {
 } = await import("../src/server/bioCounts.ts");
 const { loadReport, recordClick, recordVisit } = await import("../src/server/bioStore.ts");
 
+assert.equal(BIO_APPS[0].id, "bae");
 const truth = BIO_APPS.find((app) => app.id === "truth");
 const bae = BIO_APPS.find((app) => app.id === "bae");
 assert.equal(truth.ios, "https://apps.apple.com/fr/app/v%C3%A9rit%C3%A9-ou-v%C3%A9rit%C3%A9/id6480046704");
