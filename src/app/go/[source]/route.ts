@@ -22,6 +22,7 @@ const redirect = async (request: Request, source: PlatformSource, count: boolean
   const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
   setSourceCookie(response, source);
   if (counted) setSeenCookie(response, source);
+  response.headers.set("x-bio-method", request.method);
   return noStore(response);
 };
 
@@ -29,6 +30,7 @@ export async function HEAD(request: Request, context: { params: { source: string
   if (!isPlatformSource(context.params.source)) return new NextResponse(null, { status: 404 });
   const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
   setSourceCookie(response, context.params.source);
+  response.headers.set("x-bio-method", request.method);
   return noStore(response);
 }
 
@@ -36,7 +38,7 @@ export async function GET(request: Request, { params }: { params: { source: stri
   if (!isPlatformSource(params.source)) return new NextResponse("Introuvable", { status: 404 });
   const source = params.source;
   const count = shouldCountVisit({
-    method: "GET",
+    method: request.method,
     prefetch: isPrefetchRequest(request.headers),
     seen: cookies().get(BIO_SEEN_COOKIE)?.value,
     source,
