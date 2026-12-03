@@ -1,5 +1,46 @@
+import { ReactNode } from "react";
+
 import { ProgressBar } from "~/components/progressBar";
 import "~/app/globals.css";
+
+const CONTACT = "contact@taabapps.com";
+
+const Section = ({ title, children }: { title: string; children: ReactNode }) => (
+  <section className="mb-8">
+    <h2 className="text-2xl font-bold mb-4 text-blue-600">{title}</h2>
+    {children}
+  </section>
+);
+
+const P = ({ children }: { children: ReactNode }) => (
+  <p className="text-lg mb-3 text-gray-700 leading-relaxed">{children}</p>
+);
+
+const List = ({ children }: { children: ReactNode }) => (
+  <ul className="list-disc list-inside text-lg text-gray-700 leading-relaxed ml-4 space-y-2 mb-3">
+    {children}
+  </ul>
+);
+
+const ExtLink = ({ href, children }: { href: string; children: ReactNode }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noreferrer"
+    className="text-blue-500 underline hover:text-blue-700 transition-colors"
+  >
+    {children}
+  </a>
+);
+
+const Mail = () => (
+  <a
+    href={`mailto:${CONTACT}`}
+    className="text-blue-500 underline hover:text-blue-700 transition-colors"
+  >
+    {CONTACT}
+  </a>
+);
 
 const PrivacyPolicyForBae = () => (
   <main>
@@ -10,108 +51,251 @@ const PrivacyPolicyForBae = () => (
         Privacy Policy
       </h1>
       <p className="text-sm text-center text-gray-500 mb-8">
-        Last updated: March 27, 2026
+        Last updated: December 2, 2026
       </p>
-      <p className="text-lg mb-8 text-gray-700 leading-relaxed">
-        This Privacy Policy describes how Bae ("we", "our", or "us") collects,
-        uses, and protects your information when you use our mobile application.
-      </p>
+      <P>
+        This policy explains what data the Bae app collects, why, who receives
+        it, how long it is kept, and how you can control it. Bae is published
+        by TAAB ("we", "us"), reachable at <Mail />, which is responsible for
+        this data (the "controller" under the GDPR).
+      </P>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">
-          1. Information We Collect
-        </h2>
-        <p className="text-lg mb-3 text-gray-700 leading-relaxed">
-          We may collect the following information:
-        </p>
-        <ul className="list-disc list-inside text-lg text-gray-700 leading-relaxed ml-4 space-y-2">
-          <li>Usage data (app interactions, features used)</li>
-          <li>Device information (device type, OS version)</li>
-          <li>Purchase information (subscriptions handled by Apple)</li>
-        </ul>
-        <p className="text-lg mt-4 text-gray-700 leading-relaxed">
-          We do <strong>NOT</strong> collect personally identifiable information
-          unless explicitly provided.
-        </p>
-      </section>
+      <Section title="1. Data we collect">
+        <P>
+          <strong>Data you enter in the app</strong>
+        </P>
+        <List>
+          <li>The first names of the two players.</li>
+          <li>
+            Your couple profile: how long you have been together, the type of
+            relationship, whether you live together, the moods you like (for
+            example fun, romantic, intimate or spicy), your goals, and the
+            topics you want to avoid.
+          </li>
+          <li>Your reactions to questions (for example liking or skipping one).</li>
+          <li>The questions you write yourself.</li>
+        </List>
+        <P>
+          <strong>Data collected automatically</strong>
+        </P>
+        <List>
+          <li>
+            A random account identifier created when you first open the app.
+            You never need an email address or a password.
+          </li>
+          <li>
+            How you use the app: screens viewed, questions played and time
+            spent on them, packs opened, subscription offers viewed and
+            purchases.
+          </li>
+          <li>
+            Device information: device model, iOS version, language, app
+            version, and Apple's vendor identifier.
+          </li>
+          <li>
+            Your subscription and purchase history. Payments are handled by
+            Apple: we never see your card details.
+          </li>
+          <li>
+            For advertising and campaign measurement, and only as described in
+            section 4: Apple's advertising identifier (IDFA), your approximate
+            location derived from your IP address, and data about the ads you
+            see and tap.
+          </li>
+        </List>
+        <P>
+          Some profile answers, such as the intimate or spicy moods and the
+          topics you avoid, may say something about your private life. We use
+          them only to choose the questions you see. They are never used for
+          advertising, never shared with advertisers and never sold.
+        </P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">
-          2. How We Use Information
-        </h2>
-        <p className="text-lg mb-3 text-gray-700 leading-relaxed">
-          We use collected data to:
-        </p>
-        <ul className="list-disc list-inside text-lg text-gray-700 leading-relaxed ml-4 space-y-2">
-          <li>Improve the app experience</li>
-          <li>Analyze usage and performance</li>
-          <li>Provide customer support</li>
-        </ul>
-      </section>
+      <Section title="2. Why we use it, and on what legal basis">
+        <List>
+          <li>
+            <strong>Running the app and choosing your questions</strong> (first
+            names, couple profile, reactions, your own questions, account
+            identifier, purchases): necessary to provide the service you ask
+            for. By completing the couple profile, you also explicitly consent
+            to the use of its more personal answers for this purpose. You can
+            withdraw this consent at any time by deleting your data from the
+            app's "•••" menu.
+          </li>
+          <li>
+            <strong>Understanding and improving Bae</strong> (usage statistics
+            stored in our own database and linked to the random account
+            identifier, not to your name): our legitimate interest in knowing
+            which questions and features work.
+          </li>
+          <li>
+            <strong>Google Analytics and AppsFlyer</strong> (detailed usage
+            analytics, and measuring which ad campaigns bring new players): your
+            consent where the law requires it (see section 4).
+          </li>
+          <li>
+            <strong>Ads</strong> in the free version: your consent for
+            personalized ads. Without it, ads are not personalized.
+          </li>
+          <li>
+            <strong>Answering your messages</strong>: our legitimate interest in
+            helping you.
+          </li>
+        </List>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">3. Purchases</h2>
-        <p className="text-lg text-gray-700 leading-relaxed">
-          All purchases are processed by Apple. We do not store or have access
-          to your payment information.
-        </p>
-      </section>
+      <Section title="3. Who receives your data">
+        <P>
+          We use the following providers. They process data on our behalf or,
+          for advertising, as independent companies under their own policies:
+        </P>
+        <List>
+          <li>
+            <strong>Google Firebase</strong>: anonymous sign-in, database
+            hosting, remote settings and Google Analytics.{" "}
+            <ExtLink href="https://firebase.google.com/support/privacy">
+              Privacy
+            </ExtLink>
+          </li>
+          <li>
+            <strong>Google AdMob</strong> and Google's consent form: ads in the
+            free version, and recording your ad choices.{" "}
+            <ExtLink href="https://policies.google.com/technologies/partner-sites">
+              How Google uses data
+            </ExtLink>
+          </li>
+          <li>
+            <strong>AppsFlyer</strong>: measuring installs and ad campaigns.{" "}
+            <ExtLink href="https://www.appsflyer.com/legal/services-privacy-policy/">
+              Privacy
+            </ExtLink>
+          </li>
+          <li>
+            <strong>RevenueCat</strong>: managing subscriptions.{" "}
+            <ExtLink href="https://www.revenuecat.com/privacy">Privacy</ExtLink>
+          </li>
+          <li>
+            <strong>Superwall</strong>: displaying subscription offers.{" "}
+            <ExtLink href="https://superwall.com/privacy">Privacy</ExtLink>
+          </li>
+          <li>
+            <strong>Apple</strong>: payments and the App Store.
+          </li>
+        </List>
+        <P>We do not sell your personal data.</P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">
-          4. Third-Party Services
-        </h2>
-        <p className="text-lg mb-3 text-gray-700 leading-relaxed">
-          We may use third-party services such as:
-        </p>
-        <ul className="list-disc list-inside text-lg text-gray-700 leading-relaxed ml-4 space-y-2">
-          <li>Firebase (analytics)</li>
-          <li>RevenueCat (subscription management)</li>
-        </ul>
-        <p className="text-lg mt-4 text-gray-700 leading-relaxed">
-          These services may collect anonymized data in accordance with their
-          own privacy policies.
-        </p>
-      </section>
+      <Section title="4. Ads, tracking and your choices">
+        <P>
+          In the European Economic Area, the United Kingdom and Switzerland,
+          Bae shows Google's consent form when you first open the app.
+          Accepting and refusing are equally easy, and Bae works the same
+          either way.
+        </P>
+        <List>
+          <li>
+            If you refuse, Google Analytics and AppsFlyer stay off, and ads are
+            not personalized.
+          </li>
+          <li>
+            You can change your choice at any time from the app's "•••" menu,
+            under your ad choices.
+          </li>
+        </List>
+        <P>
+          Separately, iOS asks whether Bae may track you across other
+          companies' apps and websites. If you refuse, the advertising
+          identifier is not available to Bae or its providers, and ads are not
+          personalized. You can change this in iOS Settings &gt; Privacy &amp;
+          Security &gt; Tracking.
+        </P>
+        <P>
+          Outside these regions, Google Analytics and AppsFlyer run without the
+          advertising identifier unless you allow tracking in iOS.
+        </P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">
-          5. Data Security
-        </h2>
-        <p className="text-lg text-gray-700 leading-relaxed">
-          We take reasonable measures to protect your data but cannot guarantee
-          absolute security.
-        </p>
-      </section>
+      <Section title="5. International transfers">
+        <P>
+          Some providers are based in, or access data from, the United States
+          and other countries outside the European Union. These transfers rely
+          on the EU-U.S. Data Privacy Framework where the provider is certified,
+          or on the European Commission's Standard Contractual Clauses.
+        </P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">
-          6. Your Rights
-        </h2>
-        <p className="text-lg text-gray-700 leading-relaxed">
-          You may stop all data collection by uninstalling the app.
-        </p>
-      </section>
+      <Section title="6. How long we keep data">
+        <List>
+          <li>
+            Couple profile, reactions and personalization: until you delete the
+            couple profile in the app.
+          </li>
+          <li>
+            Your own questions and other account data: as long as you use Bae,
+            or until you delete your data.
+          </li>
+          <li>
+            Detailed usage events in our database: 14 months. After that, we
+            keep only totals that identify no one.
+          </li>
+          <li>
+            Google Analytics: 14 months. Other providers keep data according to
+            their own policies.
+          </li>
+        </List>
+        <P>
+          Uninstalling the app stops all new collection, but does not erase
+          data already stored on our servers. To erase it, open the app's
+          "•••" menu and choose "Delete my data": this removes your couple
+          profile, your own questions, your reactions, your detailed usage
+          events and your account. Your subscription is handled by Apple and
+          continues until you cancel it in your App Store settings. You can
+          also write to us.
+        </P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">7. Changes</h2>
-        <p className="text-lg text-gray-700 leading-relaxed">
-          We may update this policy. Changes will be posted on this page.
-        </p>
-      </section>
+      <Section title="7. Your rights">
+        <P>
+          You can ask to access, correct or erase your data, to receive a copy
+          of it, and to restrict or object to its use, including when it is
+          based on our legitimate interest. You can withdraw your consent at
+          any time; this does not affect what happened before. Write to{" "}
+          <Mail />. We answer within one month.
+        </P>
+        <P>
+          You can also complain to your data protection authority: in France,
+          the CNIL (<ExtLink href="https://www.cnil.fr">www.cnil.fr</ExtLink>).
+        </P>
+      </Section>
 
-      <section className="mb-8">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">8. Contact</h2>
-        <p className="text-lg text-gray-700 leading-relaxed">
-          If you have any questions, contact us at:{" "}
-          <a
-            href="mailto:contact@taabapps.com"
-            className="text-blue-500 underline hover:text-blue-700 transition-colors"
-          >
-            contact@taabapps.com
-          </a>
-        </p>
-      </section>
+      <Section title="8. Security">
+        <P>
+          Data is sent over encrypted connections and stored with Google
+          Firebase. We limit what we collect to what Bae needs, but no system
+          is perfectly secure.
+        </P>
+      </Section>
+
+      <Section title="9. Age">
+        <P>
+          Bae is intended for adults. We do not knowingly collect data from
+          minors. If you believe a minor has used Bae, contact us and we will
+          delete the data.
+        </P>
+      </Section>
+
+      <Section title="10. Changes">
+        <P>
+          We will update this page when Bae's use of data changes, and show the
+          date of the last update at the top.
+        </P>
+      </Section>
+
+      <Section title="11. Contact">
+        <P>
+          For any question or request about your data: <Mail />.
+        </P>
+      </Section>
     </div>
   </main>
 );
