@@ -12,6 +12,12 @@ export const BIO_LINKS: Record<PlatformSource, { path: string; label: string }> 
   yt: { path: "/go/yt", label: "YouTube" },
 };
 
+/** Second Instagram account. Counted on its own and sent straight to the Bae App Store. */
+export const BAE_IG_SOURCE = "bae-ig" as const;
+export const BAE_IG_PATH = "/go/bae-ig";
+export type BaeIgSource = typeof BAE_IG_SOURCE;
+export type CountedVisit = PlatformSource | BaeIgSource;
+
 export const BIO_APP_IDS = ["truth", "bae"] as const;
 export type BioAppId = (typeof BIO_APP_IDS)[number];
 export const BIO_STORE_IDS = ["ios", "android"] as const;
