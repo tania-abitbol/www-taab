@@ -1,0 +1,117 @@
+import type { CouplePage } from "../types";
+
+export const questionsCopine: CouplePage = {
+  slug: "questions-a-poser-a-sa-copine",
+  label: "Questions à poser à sa copine",
+  h1: "40 questions à poser à sa copine pour la connaître par cœur",
+  metaTitle: "40 questions à poser à sa copine (originales et sincères) | Bae",
+  description:
+    "40 questions à poser à sa copine : ses goûts, ce qui la touche, ses rêves et votre histoire. De quoi sortir du « tu as passé une bonne journée ? ».",
+  eyebrow: "Questions",
+  intro: [
+    "Connaître quelqu'un par cœur, c'est savoir ce qu'elle commande au restaurant. C'est aussi savoir ce qui la fait douter, ce qu'elle espère et ce qu'elle a remarqué chez toi.",
+    "Ces 40 questions vont du détail du quotidien aux sujets qui comptent. Pose-en deux ou trois, écoute, et rebondis sur ce qu'elle dit plutôt que de passer à la suivante.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "Les petits détails",
+      items: [
+        "Quel est ton moment préféré de la journée ?",
+        "Quelle odeur te ramène immédiatement en enfance ?",
+        "Quel plat te console quand tout va de travers ?",
+        "Quelle série pourrais-tu recommencer depuis le début ?",
+        "Qu'est-ce que tu achètes toujours, même quand tu n'en as pas besoin ?",
+        "Quelle est ta saison, et pourquoi celle-là ?",
+        "Quel vêtement gardes-tu depuis des années sans pouvoir le jeter ?",
+        "Quelle chanson connais-tu entièrement par cœur ?",
+        "Quel petit luxe te fait le plus plaisir ?",
+        "Qu'est-ce qui t'agace chez les gens et que tu fais toi aussi ?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "Ce qui la touche",
+      items: [
+        "Quelle attention t'a le plus marquée, venant de quelqu'un ?",
+        "Qu'est-ce qui te fait te sentir écoutée ?",
+        "Quelle est la dernière chose qui t'a fait pleurer de rire ?",
+        "De qui te sens-tu la plus proche dans ta famille ?",
+        "Quelle amie te connaît mieux que moi, et sur quel sujet ?",
+        "Qu'est-ce qui te blesse plus qu'on ne l'imagine ?",
+        "Dans quel endroit te sens-tu complètement toi-même ?",
+        "Quel souvenir te redonne confiance quand tu doutes ?",
+        "Qu'est-ce que tu aurais aimé qu'on te dise plus tôt ?",
+        "Qu'est-ce que je dis parfois et qui te fait du bien sans que je le sache ?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Des centaines d'autres, sans avoir à chercher",
+      text: "Bae range plus de 500 questions par thème, du plus drôle au plus intime. Vous choisissez l'ambiance, le jeu fait le reste.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "Ses rêves et ses projets",
+      items: [
+        "Qu'est-ce que tu ferais si tu étais sûre de ne pas échouer ?",
+        "Quelle vie t'imaginais-tu à vingt ans, et qu'en reste-t-il ?",
+        "Dans quel pays pourrais-tu vivre un an ?",
+        "Quelle femme t'inspire, connue ou non ?",
+        "Qu'est-ce que tu veux apprendre avant la fin de l'année ?",
+        "Quel rêve as-tu mis de côté en pensant que c'était trop tard ?",
+        "À quoi ressemble la maison où tu te vois vieillir ?",
+        "Qu'est-ce que tu aimerais qu'on dise de toi plus tard ?",
+        "Quel est le prochain cap que tu veux passer ?",
+        "De quoi as-tu besoin pour y arriver, et en quoi je peux t'aider ?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "Votre histoire",
+      items: [
+        "Qu'as-tu raconté à ta meilleure amie après notre premier rendez-vous ?",
+        "À quel moment t'es-tu dit « lui, c'est différent » ?",
+        "Quel est le geste que je fais et que tu ne voudrais jamais voir disparaître ?",
+        "Quelle photo de nous deux préfères-tu ?",
+        "Qu'est-ce que j'ai changé dans ta vie, en bien ?",
+        "Sur quoi aimerais-tu que je fasse un effort ?",
+        "Quel week-end à deux referais-tu demain ?",
+        "Qu'est-ce qui te rassure chez moi ?",
+        "Quelle surprise te ferait vraiment plaisir ?",
+        "Qu'est-ce que tu attends de nous cette année ?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Écouter compte plus que demander",
+      items: [
+        { title: "Relance sur un détail", text: "« Pourquoi celle-là ? » ou « C'était comment ? » montre que tu as écouté, et ouvre la suite." },
+        { title: "Retiens une réponse", text: "Le plat qui console, la surprise qui ferait plaisir : sers-t'en dans le mois qui suit." },
+        { title: "Pas de solution immédiate", text: "Si elle confie un doute, demande d'abord si elle veut un avis ou simplement être entendue." },
+        { title: "Laisse-la te retourner la question", text: "Réponds avec la même sincérité. Sinon l'échange ne va que dans un sens." },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Quelles questions poser à sa copine par message ?",
+      a: "Les questions légères et précises passent bien à l'écrit : son moment préféré de la journée, la chanson qu'elle connaît par cœur, le week-end qu'elle referait. Garde les sujets sensibles pour un moment à deux.",
+    },
+    {
+      q: "Comment relancer la conversation quand on s'est tout dit ?",
+      a: "On ne s'est jamais tout dit : les réponses changent avec les années. Repose une question d'il y a deux ans, ou choisis un thème que vous évitez par habitude.",
+    },
+    {
+      q: "Quelles questions éviter ?",
+      a: "Celles qui comparent (aux ex, aux amies) et celles dont tu attends une seule bonne réponse. Une question est réussie quand toute réponse est acceptable.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-14",
+};

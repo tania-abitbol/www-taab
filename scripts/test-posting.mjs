@@ -964,7 +964,7 @@ assert.equal(ackCursor(fresh, -1), fresh);
 assert.equal(ackCursor(fresh, 99), fresh);
 
 const { readFileSync } = await import("node:fs");
-const uploadRoute = readFileSync(new URL("../src/app/posting/upload/route.ts", import.meta.url), "utf8");
+const uploadRoute = readFileSync(new URL("../src/app/(site)/posting/upload/route.ts", import.meta.url), "utf8");
 assert.equal(uploadRoute.includes("export const maxDuration = 60"), true);
 assert.equal(uploadRoute.includes("export async function GET"), true);
 const dashboard = readFileSync(new URL("../src/components/posting/PostingDashboard.tsx", import.meta.url), "utf8");

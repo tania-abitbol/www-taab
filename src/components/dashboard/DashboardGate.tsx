@@ -1,4 +1,4 @@
-import { unlockDashboard } from "~/app/dashboard/creator/actions";
+import { unlockDashboard } from "~/app/(site)/dashboard/creator/actions";
 
 export const DashboardGate = ({
   refused,
