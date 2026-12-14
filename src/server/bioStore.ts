@@ -1,7 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from "fs/promises";
 import path from "path";
 
-import type { BioAppId, BioStoreId, PlatformSource } from "~/config/bioLinks";
+import type { BioAppId, BioStoreId, CountedVisit } from "~/config/bioLinks";
 import { blobsContext, type BlobsContext } from "~/server/postingBlobs";
 import {
   type DayCounts,
@@ -167,7 +167,7 @@ const enqueue = <T>(job: () => Promise<T>) => {
   return run;
 };
 
-export const recordVisit = (source: PlatformSource, date = parisDate()) => enqueue(() => mutate(date, (day) => addVisit(day, source)));
+export const recordVisit = (source: CountedVisit, date = parisDate()) => enqueue(() => mutate(date, (day) => addVisit(day, source)));
 
 export const recordClick = (source: StoredSource, app: BioAppId, store: BioStoreId, date = parisDate()) =>
   enqueue(() => mutate(date, (day) => addClick(day, source, app, store)));

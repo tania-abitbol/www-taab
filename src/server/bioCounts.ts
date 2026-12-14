@@ -1,7 +1,7 @@
-import { BIO_APP_IDS, BIO_STORE_IDS, type BioAppId, type BioStoreId, type PlatformSource, isPlatformSource } from "~/config/bioLinks";
+import { BAE_IG_SOURCE, BIO_APP_IDS, BIO_STORE_IDS, type BioAppId, type BioStoreId, type CountedVisit, isPlatformSource } from "~/config/bioLinks";
 
 export const PARIS_TZ = "Europe/Paris";
-export const STORED_SOURCES = ["ig", "fb", "tt", "yt", "direct"] as const;
+export const STORED_SOURCES = ["ig", "fb", "tt", "yt", "direct", BAE_IG_SOURCE] as const;
 export type StoredSource = (typeof STORED_SOURCES)[number];
 
 export const SOURCE_LABELS: Record<StoredSource, string> = {
@@ -10,6 +10,7 @@ export const SOURCE_LABELS: Record<StoredSource, string> = {
   tt: "TikTok",
   yt: "YouTube",
   direct: "Sans lien court",
+  "bae-ig": "Instagram Bae",
 };
 
 export const BIO_SOURCE_COOKIE = "taab_bio_src";
@@ -33,13 +34,14 @@ const clickRow = (): Record<BioAppId, Record<BioStoreId, number>> => ({
 });
 
 export const emptyDay = (): DayCounts => ({
-  visits: { ig: 0, fb: 0, tt: 0, yt: 0, direct: 0 },
+  visits: { ig: 0, fb: 0, tt: 0, yt: 0, direct: 0, "bae-ig": 0 },
   clicks: {
     ig: clickRow(),
     fb: clickRow(),
     tt: clickRow(),
     yt: clickRow(),
     direct: clickRow(),
+    "bae-ig": clickRow(),
   },
 });
 
@@ -68,7 +70,7 @@ export const cleanDay = (value: unknown): DayCounts | null => {
   return day;
 };
 
-export const addVisit = (day: DayCounts, source: PlatformSource) => {
+export const addVisit = (day: DayCounts, source: CountedVisit) => {
   day.visits[source] += 1;
 };
 

@@ -9,7 +9,7 @@ const dir = await mkdtemp(path.join(tmpdir(), "bio-links-"));
 process.env.BIO_LINKS_DIR = dir;
 delete process.env.NETLIFY_BLOBS_CONTEXT;
 
-const { BIO_APPS, BIO_LINKS, storeClickPath, storeDestination } = await import("../src/config/bioLinks.ts");
+const { BAE_IG_PATH, BAE_IG_SOURCE, BIO_APPS, BIO_LINKS, storeClickPath, storeDestination } = await import("../src/config/bioLinks.ts");
 const {
   cleanDay,
   eachDate,
@@ -36,6 +36,9 @@ assert.deepEqual(
   Object.values(BIO_LINKS).map((link) => link.path),
   ["/go/ig", "/go/fb", "/go/tt", "/go/yt"],
 );
+assert.equal(BAE_IG_SOURCE, "bae-ig");
+assert.equal(BAE_IG_PATH, "/go/bae-ig");
+assert.equal(storeDestination("bae", "ios"), bae.ios);
 
 assert.equal(parisDate(new Date("2026-11-30T22:30:00Z")), "2026-11-30");
 assert.equal(parisDate(new Date("2026-11-30T23:30:00Z")), "2026-12-01");
@@ -53,6 +56,10 @@ assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: undefined,
 assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: "ig", source: "ig" }), false);
 assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: "ig", source: "fb" }), true);
 assert.equal(shouldCountVisit({ method: "HEAD", prefetch: false, seen: undefined, source: "ig" }), false);
+assert.equal(shouldCountVisit({ method: "HEAD", prefetch: false, seen: undefined, source: "bae-ig" }), false);
+assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: undefined, source: "bae-ig" }), true);
+assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: "bae-ig", source: "bae-ig" }), false);
+assert.equal(shouldCountVisit({ method: "GET", prefetch: false, seen: "bae-ig", source: "ig" }), true);
 assert.equal(shouldCountVisit({ method: "GET", prefetch: true, seen: undefined, source: "ig" }), false);
 assert.equal(isPrefetchRequest(new Headers({ purpose: "prefetch" })), true);
 assert.equal(isPrefetchRequest(new Headers({ "sec-purpose": "preview" })), true);
@@ -60,16 +67,19 @@ assert.equal(isPrefetchRequest(new Headers({ "next-router-prefetch": "1" })), tr
 assert.equal(isPrefetchRequest(new Headers()), false);
 assert.equal(sourceFromCookie(undefined), "direct");
 assert.equal(sourceFromCookie("ig"), "ig");
+assert.equal(sourceFromCookie("bae-ig"), "direct");
 assert.equal(sourceFromCookie("nope"), "direct");
 assert.equal(cleanDay("nope"), null);
 assert.equal(cleanDay({ visits: { ig: 2, fb: -1 }, clicks: { tt: { truth: { ios: 4 } } } }).visits.ig, 2);
 assert.equal(cleanDay({ visits: { ig: 2, fb: -1 } }).visits.fb, 0);
+assert.equal(cleanDay({ visits: { ig: 2 } }).visits["bae-ig"], 0);
 
 const day = "2026-11-30";
 await Promise.all([
   recordVisit("ig", day),
   recordVisit("ig", day),
   recordVisit("tt", day),
+  recordVisit("bae-ig", day),
   recordClick("ig", "truth", "ios", day),
   recordClick("direct", "bae", "ios", day),
 ]);
@@ -78,10 +88,13 @@ assert.equal(report.days.length, 2);
 assert.equal(report.days[0].visits.ig, 2);
 assert.equal(report.days[0].visits.tt, 1);
 assert.equal(report.days[0].visits.fb, 0);
+assert.equal(report.days[0].visits["bae-ig"], 1);
+assert.equal(report.days[0].clicks["bae-ig"].bae.ios, 0);
 assert.equal(report.days[1].visits.ig, 0);
 assert.equal(report.days[0].clicks.ig.truth.ios, 1);
 assert.equal(report.days[0].clicks.direct.bae.ios, 1);
 assert.equal(report.totals.visits.ig, 2);
+assert.equal(report.totals.visits["bae-ig"], 1);
 assert.equal(report.totals.clicks.ig.truth.android, 0);
 const stored = JSON.parse(await readFile(path.join(dir, `${day}.json`), "utf8"));
 assert.deepEqual(Object.keys(stored).sort(), ["clicks", "visits"]);
@@ -143,5 +156,6 @@ await assert.rejects(() => loadReport(blobDay, blobDay));
 globalThis.fetch = originalFetch;
 
 assert.equal(emptyDay().visits.direct, 0);
+assert.equal(emptyDay().visits["bae-ig"], 0);
 await rm(dir, { recursive: true, force: true });
 console.log("bio-links ok");

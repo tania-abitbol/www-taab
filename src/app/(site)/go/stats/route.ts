@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 
-import { BIO_APPS, BIO_LINKS } from "~/config/bioLinks";
+import { BAE_IG_PATH, BAE_IG_SOURCE, BIO_APPS, BIO_LINKS } from "~/config/bioLinks";
 import { PARIS_TZ, SOURCE_LABELS, parisDate, resolveRange } from "~/server/bioCounts";
 import { noStore } from "~/server/bioHttp";
 import { loadReport } from "~/server/bioStore";
@@ -20,7 +20,9 @@ export const runtime = "nodejs";
  *    GET /go/stats?from=2026-11-01&to=2026-11-30
  *
  * Timezone Europe/Paris. Default: the last 14 days, today included.
- * Maximum span: 120 days. visits are page arrivals through /go/<source>.
+ * Maximum span: 120 days. visits are arrivals through /go/<source>.
+ * ig, fb, tt and yt redirect to /liens. bae-ig redirects straight to the
+ * Bae App Store and is counted on its own source.
  * A second fetch of the same source within 30 seconds is not counted again.
  * clicks are store-button presses, including source "direct" when the
  * visitor opened /liens without a short link.
@@ -45,7 +47,10 @@ export async function GET(request: Request) {
         sources: SOURCE_LABELS,
         apps: Object.fromEntries(BIO_APPS.map((app) => [app.id, app.name])),
         stores: { ios: "App Store", android: "Google Play" },
-        links: Object.fromEntries(Object.entries(BIO_LINKS).map(([id, link]) => [id, link.path])),
+        links: {
+          ...Object.fromEntries(Object.entries(BIO_LINKS).map(([id, link]) => [id, link.path])),
+          [BAE_IG_SOURCE]: BAE_IG_PATH,
+        },
         days: report.days,
         totals: report.totals,
       }),
