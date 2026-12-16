@@ -61,6 +61,6 @@ export const questionDuJour: CouplePage = {
       a: "Elles sont écrites par l'équipe de Bae, le jeu de couple, et tirées des listes publiées sur ce site. Les questions coquines n'en font pas partie : vous pouvez ouvrir la page n'importe où.",
     },
   ],
-  related: ["questions-pour-couple", "questions-relation-a-distance", "tu-preferes-couple"],
+  related: ["application-pour-couple", "questions-pour-couple", "questions-relation-a-distance"],
   updated: "2026-12-16",
 };

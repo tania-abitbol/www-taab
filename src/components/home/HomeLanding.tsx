@@ -37,8 +37,18 @@ const MARQUEE_WORDS = ["Date nights", "Game nights", "Couples", "Friends", "Part
 
 const navLinks = [
   { label: "Apps", href: "#apps" },
+  { label: "Couple guides", href: "/en/couple" },
   { label: "Numbers", href: "#numbers" },
   { label: "Contact", href: "#contact" },
+];
+
+const COUPLE_GUIDES = [
+  { label: "Couple guides", href: "/en/couple", lang: "en" },
+  { label: "Guides pour couple", href: "/couple", lang: "fr" },
+  { label: "Guías para parejas", href: "/es/couple", lang: "es" },
+  { label: "Ratgeber für Paare", href: "/de/couple", lang: "de" },
+  { label: "Guide per la coppia", href: "/it/couple", lang: "it" },
+  { label: "Guias para casais", href: "/pt/couple", lang: "pt-BR" },
 ];
 
 const buttonBase =
@@ -185,6 +195,29 @@ export const HomeLanding = () => {
                 ))}
               </div>
             </div>
+          </section>
+
+          {/* Couple guides */}
+          <section aria-labelledby="guides-title" className={`${container} pb-24 md:pb-36`}>
+            <Reveal>
+              <div className="grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-end">
+                <div>
+                  <h2 id="guides-title" className={`${sectionTitle} mb-6`}>
+                    Something to talk about tonight.
+                  </h2>
+                  <p className={bodyCopy}>Free question lists, date ideas and games for couples, written by the team behind Bae.</p>
+                </div>
+                <ul className="flex flex-wrap gap-3 md:justify-end">
+                  {COUPLE_GUIDES.map(({ label, href, lang }) => (
+                    <li key={href}>
+                      <a href={href} hrefLang={lang} lang={lang} onClick={trackCta(`guides_${lang}`)} className={`${buttonBase} h-12 border border-black/15 bg-white px-5 text-base text-black focus-visible:ring-black`}>
+                        {label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
           </section>
 
           {/* Numbers */}

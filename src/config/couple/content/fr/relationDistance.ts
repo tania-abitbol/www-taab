@@ -125,6 +125,6 @@ export const relationDistance: CouplePage = {
       a: "Oui. Deux repères aident beaucoup : une prochaine date de retrouvailles toujours fixée, et une idée, même vague, du moment où la distance prendra fin.",
     },
   ],
-  related: ["question-du-jour", "questions-pour-couple", "idees-cadeaux-couple"],
+  related: ["question-du-jour", "application-pour-couple", "idees-cadeaux-couple"],
   updated: "2026-12-16",
 };

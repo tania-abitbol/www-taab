@@ -5,6 +5,7 @@ import type { Block, CoupleContent, CouplePage, DatePlace, Locale } from "~/conf
 import { photoUrl } from "~/config/couple/photos";
 
 import { BaeCard, CoupleShell, focusRing } from "./CoupleShell";
+import { CoupleTest } from "./CoupleTest";
 import { DateIdeaGenerator } from "./DateIdeaGenerator";
 import { PageCard } from "./PageCard";
 import { Photo } from "./Photo";
@@ -49,7 +50,7 @@ const BlockView = ({ block, page, start, locale }: { block: Block; page: CoupleP
       <h2 id={`${block.id}-title`} className={h2}>
         {block.title}
       </h2>
-      {block.intro && <p className={`${prose} mt-4 max-w-3xl`}>{block.intro}</p>}
+      {"intro" in block && block.intro && <p className={`${prose} mt-4 max-w-3xl`}>{block.intro}</p>}
 
       {block.type === "questions" && (
         <ol start={start} className="mt-6 flex flex-col gap-2">
@@ -75,11 +76,56 @@ const BlockView = ({ block, page, start, locale }: { block: Block; page: CoupleP
         </ul>
       )}
 
+      {block.type === "text" && (
+        <div className="mt-6 flex max-w-3xl flex-col gap-4">
+          {block.paragraphs.map((paragraph) => (
+            <p key={paragraph} className={prose}>
+              {paragraph}
+            </p>
+          ))}
+        </div>
+      )}
+
+      {block.type === "comparison" && (
+        <>
+          <div role="region" aria-labelledby={`${block.id}-title`} tabIndex={0} className={`mt-6 overflow-x-auto rounded-2xl bg-white ${focusRing}`}>
+            <table className="w-full min-w-[760px] border-collapse text-left font-body text-base">
+              <thead>
+                <tr className="border-b border-black/15">
+                  {block.columns.map((column) => (
+                    <th key={column} scope="col" className="p-5 font-bold">
+                      {column}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {block.rows.map(([name, ...cells]) => (
+                  <tr key={name} className="border-b border-black/10 last:border-0">
+                    <th scope="row" className="p-5 align-top font-bold">
+                      {name}
+                    </th>
+                    {cells.map((cell, index) => (
+                      <td key={index} className="p-5 align-top leading-relaxed text-gray-800">
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {block.note && <p className="mt-4 max-w-3xl font-body text-sm leading-relaxed text-gray-700">{block.note}</p>}
+        </>
+      )}
+
       {block.type === "products" && <ProductGrid items={block.items} page={page.key} locale={locale} ui={content.ui} />}
 
       {block.type === "tool" && (
         <div className="mt-6">
-          {block.tool === "question-of-the-day" ? <QuestionOfTheDay questions={dailyQuestions(content.pages)} ui={content.ui} /> : <DateIdeaGenerator ideas={content.dateIdeas} ui={content.ui} />}
+          {block.tool === "question-of-the-day" && <QuestionOfTheDay questions={dailyQuestions(content.pages)} ui={content.ui} />}
+          {block.tool === "couple-test" && content.test && <CoupleTest test={content.test} />}
+          {block.tool === "date-ideas" && <DateIdeaGenerator ideas={content.dateIdeas} ui={content.ui} />}
           {block.tool === "date-ideas" && <DateIdeaList content={content} />}
         </div>
       )}
@@ -167,6 +213,12 @@ export const CoupleArticle = ({ page, locale }: { page: CouplePage; locale: Loca
         <div className="mt-8 aspect-[4/3] overflow-hidden rounded-3xl bg-gray-200 sm:aspect-[2/1]">
           <Photo id={page.cover} ratio={0.6} sizes="(min-width: 1104px) 1040px, 100vw" widths={[640, 1040, 1600]} eager />
         </div>
+        {page.answer && (
+          <div className="mt-8 max-w-3xl rounded-3xl bg-yellow p-6 sm:p-8">
+            <p className="font-title text-xl">{ui.inShort}</p>
+            <p className="mt-2 font-body text-lg leading-relaxed">{page.answer}</p>
+          </div>
+        )}
         <div className="mt-8 flex flex-col gap-4">
           {page.intro.map((paragraph) => (
             <p key={paragraph} className={`${prose} max-w-3xl`}>
@@ -217,6 +269,23 @@ export const CoupleArticle = ({ page, locale }: { page: CouplePage; locale: Loca
               ))}
             </dl>
           </section>
+
+          {page.sources && (
+            <section aria-labelledby="sources-title">
+              <h2 id="sources-title" className="font-title text-2xl">
+                {ui.sources}
+              </h2>
+              <ul className="mt-3 flex flex-col gap-2">
+                {page.sources.map(({ label, url }) => (
+                  <li key={url}>
+                    <a href={url} rel="noopener" className={`rounded font-body text-base underline underline-offset-4 ${focusRing}`}>
+                      {label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {related.length > 0 && (
             <section aria-labelledby="related-title">

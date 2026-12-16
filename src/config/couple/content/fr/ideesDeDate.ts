@@ -63,6 +63,6 @@ export const ideesDeDate: CouplePage = {
       a: "Le rythme qui tient est celui que vous respectez. Un soir fixe toutes les deux semaines vaut mieux qu'une promesse hebdomadaire abandonnée au bout d'un mois.",
     },
   ],
-  related: ["idees-cadeaux-couple", "questions-pour-couple", "tu-preferes-couple"],
+  related: ["routine-couple", "idees-cadeaux-couple", "tu-preferes-couple"],
   updated: "2026-12-16",
 };

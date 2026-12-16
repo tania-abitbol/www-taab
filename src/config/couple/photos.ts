@@ -11,6 +11,13 @@ const PHOTOS = {
   coverDistance: "1602009178093-743e06d91af4",
   coverDates: "1529175283207-194a414b9ffa",
   coverGifts: "1758874089799-2ab9dafc10ef",
+  coverApp: "1758876200754-17a09a6c2728",
+  coverCommunication: "1758523416144-d100288c5451",
+  coverSilence: "1758524944637-a515455f95ec",
+  coverArgument: "1758524944737-fb8a4034541b",
+  coverRoutine: "1758522484059-eb221a79af3a",
+  coverTest: "1758523417921-0f4884c38481",
+  coverBae: "1758522483509-c9744843d7fd",
   // Gift ideas
   cards: "1605420801008-456056f2c700",
   boardGame: "1677024486583-5539ae4cfc67",

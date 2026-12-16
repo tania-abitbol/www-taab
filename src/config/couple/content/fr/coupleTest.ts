@@ -1,0 +1,36 @@
+import type { CoupleTestContent } from "../../types";
+
+export const coupleTest: CoupleTestContent = {
+  choices: ["Oui, tout à fait", "Pas toujours", "Non, j'aimerais que ça change"],
+  questions: [
+    { statement: "On se parle vraiment, pas seulement d'organisation.", talk: "De quoi aimerais-tu qu'on parle plus souvent ?" },
+    { statement: "On s'écoute quand quelque chose nous pèse.", talk: "Quand ça ne va pas, tu veux que je t'aide ou que je t'écoute ?" },
+    { statement: "On rit souvent ensemble.", talk: "Quel est notre dernier vrai fou rire ?" },
+    { statement: "Après une dispute, on arrive à en reparler calmement.", talk: "Qu'est-ce qui t'aide à redescendre après une dispute ?" },
+    { statement: "Les tâches et la charge mentale sont bien partagées.", talk: "Quelle tâche voudrais-tu ne plus avoir à penser ?" },
+    { statement: "On s'accorde du temps rien qu'à deux.", talk: "Quel soir de la semaine peut devenir le nôtre ?" },
+    { statement: "Les gestes tendres font partie de nos journées.", talk: "Quel geste de ma part te fait le plus de bien ?" },
+    { statement: "On parle facilement de nos envies, au lit comme ailleurs.", talk: "Quelle envie n'as-tu jamais osé me dire ?" },
+    { statement: "On parle d'argent sans se tendre.", talk: "Qu'est-ce qui te stresse le plus quand on parle d'argent ?" },
+    { statement: "On regarde l'avenir dans la même direction.", talk: "Comment nous imagines-tu dans cinq ans ?" },
+  ],
+  intro: "10 phrases, 3 réponses possibles. Le premier répond en secret, puis passe le téléphone.",
+  start: "Commencer le test",
+  turn: ["Première personne", "Deuxième personne"],
+  progress: "{current} sur {total}",
+  passTitle: "Passe le téléphone",
+  passText: "Tes réponses sont cachées. C'est au tour de l'autre, sans lui souffler.",
+  passButton: "C'est à moi",
+  resultTitle: "{count} réponses identiques sur {total}",
+  resultTexts: [
+    { min: 8, text: "Vous voyez votre couple presque de la même façon. Regardez quand même ce qui vous manque à tous les deux." },
+    { min: 5, text: "Vous êtes d'accord sur l'essentiel, avec quelques surprises. Elles font de très bonnes conversations." },
+    { min: 0, text: "Vous ne vivez pas les choses pareil. Ce n'est pas un mauvais signe : maintenant, vous savez de quoi parler." },
+  ],
+  toTalk: "À parler ce soir",
+  shared: "Vous avez répondu pareil, et rien ne semble manquer. Choisissez une question de nos listes pour prolonger la soirée.",
+  restart: "Recommencer",
+  share: "Copier pour l'envoyer à un autre couple",
+  shareText: "On a {count} réponses identiques sur {total} au test de couple. Et vous ? https://taabapps.com/couple/test-de-couple",
+  copied: "Copié",
+};

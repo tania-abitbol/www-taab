@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/` },
     { url: `${SITE_URL}/creators` },
     { url: `${SITE_URL}/createurs` },
+    { url: `${SITE_URL}/bae` },
     ...LIVE_LOCALES.flatMap((locale) => {
       const { pages } = coupleContent(locale);
       return [

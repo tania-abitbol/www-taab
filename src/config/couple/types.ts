@@ -38,11 +38,16 @@ export type Products = {
   items: Product[];
 };
 
-export type Tool = { type: "tool"; id: string; title: string; intro?: string; tool: "question-of-the-day" | "date-ideas" };
+export type Tool = { type: "tool"; id: string; title: string; intro?: string; tool: "question-of-the-day" | "date-ideas" | "couple-test" };
+
+export type TextBlock = { type: "text"; id: string; title: string; paragraphs: string[] };
+
+/** The first cell of each row names it. */
+export type Comparison = { type: "comparison"; id: string; title: string; intro?: string; columns: string[]; rows: string[][]; note?: string };
 
 export type BaeBlock = { type: "bae"; title: string; text: string };
 
-export type Block = QuestionList | Tips | Products | Tool | BaeBlock;
+export type Block = QuestionList | Tips | Products | Tool | TextBlock | Comparison | BaeBlock;
 
 export type CouplePage = {
   /** Same in every language: ties the translations of a page together. Equal to the French slug. */
@@ -54,9 +59,14 @@ export type CouplePage = {
   metaTitle: string;
   description: string;
   cover: PhotoId;
+  /** "talk": pages about a difficulty, listed apart on the hub and kept out of the question of the day. */
+  topic?: "talk";
   intro: string[];
+  /** Two or three sentences that answer the search on their own. Search engines and assistants quote this passage. */
+  answer?: string;
   blocks: Block[];
   faq: { q: string; a: string }[];
+  sources?: { label: string; url: string }[];
   /** Keys of other pages. */
   related: string[];
   /** ISO date of the last real content change. */
@@ -87,6 +97,9 @@ export type CoupleUi = {
   seeOn: string;
   faq: string;
   readNext: string;
+  inShort: string;
+  sources: string;
+  hubTalkTitle: string;
   otherLanguages: string;
   downloadBae: string;
   baeName: string;
@@ -104,4 +117,25 @@ export type CoupleUi = {
   copied: string;
 };
 
-export type CoupleContent = { ui: CoupleUi; dateIdeas: DateIdea[]; pages: CouplePage[] };
+/** Both partners answer the same questions in turn on one phone, then compare. */
+export type CoupleTestContent = {
+  questions: { statement: string; talk: string }[];
+  choices: string[];
+  start: string;
+  intro: string;
+  turn: [string, string];
+  progress: string;
+  passTitle: string;
+  passText: string;
+  passButton: string;
+  resultTitle: string;
+  resultTexts: { min: number; text: string }[];
+  toTalk: string;
+  shared: string;
+  restart: string;
+  share: string;
+  shareText: string;
+  copied: string;
+};
+
+export type CoupleContent = { ui: CoupleUi; dateIdeas: DateIdea[]; pages: CouplePage[]; test?: CoupleTestContent };

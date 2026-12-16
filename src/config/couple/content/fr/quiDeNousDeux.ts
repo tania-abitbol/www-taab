@@ -132,6 +132,6 @@ export const quiDeNousDeux: CouplePage = {
       a: "C'est le même jeu. « Qui de nous deux » se joue à deux, « Qui est le plus susceptible de » désigne une personne dans un groupe.",
     },
   ],
-  related: ["tu-preferes-couple", "questions-pour-couple", "questions-coquines-couple"],
+  related: ["test-de-couple", "tu-preferes-couple", "questions-coquines-couple"],
   updated: "2026-12-16",
 };

@@ -72,4 +72,9 @@ export const partnerLink = (partner: PartnerId, query: string, locale: Locale) =
 };
 
 const APP_STORE_COUNTRY: Record<Locale, string> = { fr: "fr", en: "us", es: "es", de: "de", it: "it", pt: "br" };
-export const baeAppStoreUrl = (locale: Locale) => `https://apps.apple.com/${APP_STORE_COUNTRY[locale]}/app/id1574150149`;
+/**
+ * `pt` and `ct` come from App Store Connect (Analyses > Campagnes): Apple then counts the downloads these pages bring.
+ * One campaign for the whole section, because Apple hides a campaign until five people have installed from it.
+ */
+export const baeAppStoreUrl = (locale: Locale) =>
+  `https://apps.apple.com/${APP_STORE_COUNTRY[locale]}/app/id1574150149?pt=128359879&ct=blog-couple&mt=8`;

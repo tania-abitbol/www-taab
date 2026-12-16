@@ -47,8 +47,8 @@ export const hreflang = (key?: string): Record<string, string> => {
   };
 };
 
-/** Pool of the question of the day: every list except the spicy one, so the page is safe to open anywhere. */
+/** Pool of the question of the day: every list except the spicy one and those about a difficulty, so the page is safe to open anywhere. */
 export const dailyQuestions = (pages: CouplePage[]): string[] =>
   pages
-    .filter((page) => page.key !== "questions-coquines-couple")
+    .filter((page) => page.key !== "questions-coquines-couple" && page.topic !== "talk")
     .flatMap((page) => page.blocks.flatMap((block) => (block.type === "questions" && block.id !== "intimes" ? block.items : [])));

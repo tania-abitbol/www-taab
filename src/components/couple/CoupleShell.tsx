@@ -55,9 +55,9 @@ export const BaeCard = ({ page, locale, ui, title, text }: { page: string; local
   </aside>
 );
 
-/** `page` is the language-independent key used in analytics; `pageKey` is empty on the hub. */
-export const CoupleShell = ({ page, pageKey, locale, ui, children }: { page: string; pageKey?: string; locale: Locale; ui: CoupleUi; children: ReactNode }) => {
-  const languages = translations(pageKey);
+/** `page` is the language-independent key used in analytics; `pageKey` is empty on the hub. `ownPage` marks a page that exists in one language only. */
+export const CoupleShell = ({ page, pageKey, ownPage = false, locale, ui, children }: { page: string; pageKey?: string; ownPage?: boolean; locale: Locale; ui: CoupleUi; children: ReactNode }) => {
+  const languages = ownPage ? [] : translations(pageKey);
   return (
     <div className="overflow-x-clip">
       <header className={`${container} flex items-center justify-between pt-8 md:pt-10`}>

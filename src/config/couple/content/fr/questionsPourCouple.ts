@@ -160,6 +160,6 @@ export const questionsPourCouple: CouplePage = {
       a: "Commence par les questions drôles et réponds le premier. Le format jeu aide aussi : quand c'est le téléphone qui pose la question, personne n'a l'impression d'être mis sur la sellette.",
     },
   ],
-  related: ["question-du-jour", "qui-de-nous-deux", "tu-preferes-couple"],
+  related: ["test-de-couple", "question-du-jour", "manque-de-communication-couple"],
   updated: "2026-12-16",
 };
