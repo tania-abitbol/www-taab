@@ -1,0 +1,28 @@
+import type { DateIdea } from "../../types";
+
+export const dateIdeas: DateIdea[] = [
+  { title: "La cena al buio", text: "Ognuno cucina un piatto senza dire quale. Chi assaggia ha gli occhi bendati e deve indovinare gli ingredienti.", budget: "petit", place: "maison" },
+  { title: "La serata domande", text: "Telefoni a faccia in giù, un bicchiere a testa e una domanda a turno. Chi svicola lava i piatti.", budget: "gratuit", place: "maison" },
+  { title: "Il primo appuntamento, secondo tempo", text: "Tornate dove è iniziato tutto, o ricreate l'atmosfera altrove. Ognuno racconta la sua versione della serata.", budget: "petit", place: "dehors" },
+  { title: "Il cinema in casa con intervallo", text: "Una persona sceglie il film, l'altra gli snack. A metà, pausa vera per scommettere sul finale.", budget: "gratuit", place: "maison" },
+  { title: "La passeggiata senza meta", text: "A ogni incrocio si decide a turno: destra o sinistra. Ci si ferma nel primo posto che vi piace.", budget: "gratuit", place: "dehors" },
+  { title: "Il picnic al tramonto", text: "Una coperta, qualcosa da sgranocchiare e l'ora del tramonto controllata prima di uscire.", budget: "petit", place: "dehors" },
+  { title: "Il torneo di giochi", text: "Tre giochi, un trofeo ridicolo, e chi perde deve un massaggio di dieci minuti. Le carte da briscola valgono.", budget: "gratuit", place: "maison" },
+  { title: "Il museo in codice", text: "Ognuno sceglie in segreto l'opera che somiglia di più all'altra persona. All'uscita si confrontano le scelte.", budget: "petit", place: "dehors" },
+  { title: "La playlist della vostra storia", text: "Dieci canzoni a testa, una per ogni ricordo. Le ascoltate in ordine e raccontate il perché.", budget: "gratuit", place: "maison" },
+  { title: "Il corso in due", text: "Ceramica, cucina, cocktail, ballo: un'ora da principianti, insieme.", budget: "plaisir", place: "dehors" },
+  { title: "La notte fuori", text: "Una camera a meno di un'ora da casa. Spesso basta cambiare letto per cambiare conversazione.", budget: "plaisir", place: "dehors" },
+  { title: "La spa in casa", text: "Bagno o doccia calda, candele, olio da massaggio e venti minuti a testa senza guardare l'ora.", budget: "petit", place: "maison" },
+  { title: "Dal mercato ai fornelli", text: "Dieci euro a testa al mercato, senza mettervi d'accordo. Poi si cucina con quello che avete portato a casa.", budget: "petit", place: "dehors" },
+  { title: "L'album dell'anno", text: "Riguardate le foto dell'anno e tenetene trenta. Riderete, e ritroverete weekend dimenticati.", budget: "gratuit", place: "maison" },
+  { title: "L'alba", text: "Sveglia presto, thermos di caffè e un bel punto panoramico. Cornetto e cappuccino dopo fanno parte dell'appuntamento.", budget: "gratuit", place: "dehors" },
+  { title: "Il ristorante a sorteggio", text: "Ognuno scrive tre tipi di cucina su dei bigliettini. Ne pescate uno e prenotate entro un'ora.", budget: "plaisir", place: "dehors" },
+  { title: "La lista dei desideri", text: "Scrivete dieci cose a testa da fare insieme quest'anno. Quelle in comune hanno la precedenza.", budget: "gratuit", place: "maison" },
+  { title: "La degustazione in casa", text: "Tre cioccolati, tre formaggi o tre vini, con voti alla cieca. Il più economico vince più spesso di quanto si pensi.", budget: "petit", place: "maison" },
+  { title: "Turisti nella vostra città", text: "Fate la visita che consigliate a tutti e che non avete mai fatto.", budget: "petit", place: "dehors" },
+  { title: "La serata senza schermi", text: "Telefoni in un cassetto alle 20. Un gioco, un bagno caldo, due chiacchiere: quello che viene.", budget: "gratuit", place: "maison" },
+  { title: "Il karaoke in salotto", text: "Una cassa, i testi sullo schermo e il divieto assoluto di cantare intonati.", budget: "gratuit", place: "maison" },
+  { title: "La camminata con merenda", text: "Due ore di cammino con un premio in cima. Scegliete prima la merenda, poi il sentiero.", budget: "gratuit", place: "dehors" },
+  { title: "La colazione a letto", text: "Chi si alza prepara tutto, chi resta a letto sceglie la musica. Il weekend dopo si fa cambio.", budget: "petit", place: "maison" },
+  { title: "L'attività che fa paura a uno dei due", text: "Arrampicata, kart, bungee jumping: una persona sceglie, l'altra ha diritto di veto, uno solo.", budget: "plaisir", place: "dehors" },
+];

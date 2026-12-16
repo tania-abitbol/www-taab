@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopine: CouplePage = {
+  key: "questions-a-poser-a-sa-copine",
+  slug: "questions-to-ask-your-girlfriend",
+  label: "Questions to ask your girlfriend",
+  h1: "40 questions to ask your girlfriend to know her by heart",
+  metaTitle: "40 Questions to Ask Your Girlfriend (Cute and Deep) | Bae",
+  description:
+    "40 questions to ask your girlfriend about her favorite things, what moves her, her dreams, and your story. A step up from “how was your day?”",
+  cover: "coverGirlfriend",
+  intro: [
+    "Knowing someone by heart means knowing her coffee order. It also means knowing what makes her doubt herself, what she hopes for, and what she's noticed about you.",
+    "These 40 questions go from everyday details to the things that matter. Ask two or three, listen, and follow up on what she says instead of jumping to the next one.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "The little things",
+      items: [
+        "What's your favorite time of day?",
+        "What smell takes you straight back to childhood?",
+        "What's your comfort food when everything goes wrong?",
+        "What show could you start over from episode one?",
+        "What do you always end up buying, even when you don't need it?",
+        "What's your season, and why that one?",
+        "What piece of clothing have you kept for years because you can't let it go?",
+        "What song do you know every single word to?",
+        "What little luxury makes you happiest?",
+        "What annoys you about other people that you also do yourself?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "What moves her",
+      items: [
+        "What's the most thoughtful thing anyone has ever done for you?",
+        "What makes you feel listened to?",
+        "What's the last thing that made you laugh until you cried?",
+        "Who do you feel closest to in your family?",
+        "Which friend knows you better than I do, and about what?",
+        "What hurts you more than people realize?",
+        "Where do you feel completely like yourself?",
+        "What memory gives you confidence when you doubt yourself?",
+        "What do you wish someone had told you sooner?",
+        "What do I say sometimes that makes you feel good without me knowing it?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Hundreds more, no searching required",
+      text: "Bae sorts more than 500 questions by theme, from the silliest to the most intimate. You choose the mood, the game does the rest.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "Her dreams and plans",
+      items: [
+        "What would you do if you knew you couldn't fail?",
+        "At twenty, what did you think your life would look like, and how much of it came true?",
+        "What country could you live in for a year?",
+        "What woman inspires you, famous or not?",
+        "What do you want to learn before the year is over?",
+        "What dream did you put aside because you thought it was too late?",
+        "What does the house you want to grow old in look like?",
+        "What would you like people to say about you someday?",
+        "What's the next big step you want to take?",
+        "What do you need to get there, and how can I help?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "Your story",
+      items: [
+        "What did you tell your best friend after our first date?",
+        "When did you first think, “okay, this one's different”?",
+        "What's one thing I do that you never want me to stop doing?",
+        "What's your favorite picture of us?",
+        "How have I changed your life for the better?",
+        "What would you like me to work on?",
+        "Which of our weekends away would you do all over again tomorrow?",
+        "What about me makes you feel safe?",
+        "What surprise would make you really happy?",
+        "What do you want for us this year?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Listening matters more than asking",
+      items: [
+        { title: "Follow up on a detail", text: "“Why that one?” or “What was it like?” shows you were listening, and keeps things going." },
+        { title: "Remember one answer", text: "The comfort food, the surprise she'd love: put it to use within the month." },
+        { title: "Don't rush to fix it", text: "If she shares a worry, first ask whether she wants advice or just wants to be heard." },
+        { title: "Let her ask you back", text: "Answer just as honestly. Otherwise the conversation only goes one way." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Show her you were listening",
+      intro: "Two gifts that tell your story.",
+      items: [
+        { name: "An instant camera", why: "Click, the photo pops out, and it ends up on the fridge. Remember to add a pack of film.", photo: "camera", partner: "amazon", query: "instant camera" },
+        { name: "A fill-in “Our Story” book", why: "First impressions, best memories, things you've never said out loud. Fill it in separately, reread it in ten years.", photo: "book", partner: "amazon", query: "our story fill in book for couples" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "What questions can I ask my girlfriend over text?",
+      a: "Light, specific questions work well over text: her favorite time of day, the song she knows every word to, the weekend she'd do all over again. Save the sensitive topics for when you're together.",
+    },
+    {
+      q: "How do you keep the conversation going when you've talked about everything?",
+      a: "You never really have: answers change over the years. Ask something again that you asked two years ago, or pick a topic you tend to skip out of habit.",
+    },
+    {
+      q: "What questions should I avoid?",
+      a: "Anything that compares her (to exes, to friends) and anything where you only want one answer. It's a good question when any answer is okay.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-16",
+};

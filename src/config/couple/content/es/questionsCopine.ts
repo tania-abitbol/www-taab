@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopine: CouplePage = {
+  key: "questions-a-poser-a-sa-copine",
+  slug: "preguntas-para-mi-novia",
+  label: "Preguntas para mi novia",
+  h1: "40 preguntas para hacerle a tu novia y conocerla de verdad",
+  metaTitle: "40 preguntas para mi novia: originales y sinceras | Bae",
+  description:
+    "40 preguntas para hacerle a tu novia: sus gustos, lo que le llega, sus sueños y vuestra historia. Para ir más allá del «¿qué tal el día?».",
+  cover: "coverGirlfriend",
+  intro: [
+    "Conocer bien a alguien es saber qué pide en un restaurante. También es saber qué la hace dudar, qué espera y en qué se ha fijado de ti.",
+    "Estas 40 preguntas van de los detalles del día a día a los temas que importan. Hazle dos o tres, escucha y tira del hilo de lo que diga en vez de pasar a la siguiente.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "Los pequeños detalles",
+      items: [
+        "¿Cuál es tu momento favorito del día?",
+        "¿Qué olor te lleva directa a la infancia?",
+        "¿Qué plato te consuela cuando todo sale mal?",
+        "¿Qué serie podrías volver a ver desde el principio?",
+        "¿Qué compras siempre, aunque no lo necesites?",
+        "¿Cuál es tu estación del año, y por qué esa?",
+        "¿Qué prenda guardas desde hace años y no consigues tirar?",
+        "¿Qué canción te sabes entera de memoria?",
+        "¿Qué pequeño lujo te hace más feliz?",
+        "¿Qué te molesta de la gente y tú también haces?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "Lo que le llega al corazón",
+      items: [
+        "¿Qué detalle que alguien tuvo contigo no has olvidado nunca?",
+        "¿Qué hace que te sientas escuchada?",
+        "¿Qué es lo último que te ha hecho llorar de risa?",
+        "¿Con quién de tu familia tienes más conexión?",
+        "¿Qué amiga te conoce mejor que yo, y en qué tema?",
+        "¿Qué te duele más de lo que la gente se imagina?",
+        "¿En qué lugar te sientes completamente tú?",
+        "¿Qué recuerdo te devuelve la confianza cuando dudas?",
+        "¿Qué te habría gustado que te dijeran antes?",
+        "¿Qué digo a veces que te hace bien sin que yo lo sepa?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Cientos de preguntas más, sin tener que buscarlas",
+      text: "Bae ordena más de 500 preguntas por temas, de las más divertidas a las más íntimas. Vosotros elegís el ambiente y el juego hace el resto.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "Sus sueños y sus planes",
+      items: [
+        "¿Qué harías si supieras que no puedes fracasar?",
+        "¿Qué vida te imaginabas a los veinte, y qué queda de ella?",
+        "¿En qué país podrías vivir un año?",
+        "¿Qué mujer te inspira, sea famosa o no?",
+        "¿Qué quieres aprender antes de que acabe el año?",
+        "¿Qué sueño dejaste a un lado pensando que ya era tarde?",
+        "¿Cómo es la casa donde te imaginas envejeciendo?",
+        "¿Qué te gustaría que dijeran de ti el día de mañana?",
+        "¿Cuál es el próximo paso que quieres dar?",
+        "¿Qué necesitas para conseguirlo, y en qué puedo ayudarte?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "Vuestra historia",
+      items: [
+        "¿Qué le contaste a tu mejor amiga después de nuestra primera cita?",
+        "¿En qué momento pensaste «esto es diferente»?",
+        "¿Qué gesto mío no querrías que desapareciera nunca?",
+        "¿Cuál es tu foto favorita de nosotros?",
+        "¿Qué ha cambiado a mejor en tu vida desde que estoy en ella?",
+        "¿En qué te gustaría que me esforzara más?",
+        "¿Qué fin de semana nuestro repetirías mañana mismo?",
+        "¿Qué tengo yo que te da tranquilidad?",
+        "¿Qué sorpresa te haría ilusión de verdad?",
+        "¿Qué esperas de nosotros este año?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Escuchar importa más que preguntar",
+      items: [
+        { title: "Tira de un detalle", text: "«¿Por qué esa?» o «¿y cómo fue?» demuestran que has escuchado y le dan pie a seguir." },
+        { title: "Quédate con una respuesta", text: "El plato que la consuela, la sorpresa que le haría ilusión: úsalo antes de que acabe el mes." },
+        { title: "No corras a dar soluciones", text: "Si te cuenta una duda, pregúntale primero si quiere un consejo o solo que la escuches." },
+        { title: "Deja que te devuelva la pregunta", text: "Contesta con la misma sinceridad. Si no, la conversación va en una sola dirección." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Para demostrarle que has escuchado",
+      intro: "Dos regalos que cuentan vuestra historia.",
+      items: [
+        { name: "Una cámara instantánea", why: "Clic, sale la foto y acaba en la puerta de la nevera. Acuérdate de meter un paquete de película en el regalo.", photo: "camera", partner: "amazon", query: "cámara instantánea" },
+        { name: "Un libro sobre vosotros para rellenar", why: "La primera impresión, el mejor recuerdo, lo que nunca os habéis dicho. Se rellena por separado y se relee dentro de diez años.", photo: "book", partner: "amazon", query: "libro para rellenar en pareja nuestra historia" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "¿Qué preguntas hacerle a mi novia por WhatsApp?",
+      a: "Las ligeras y concretas funcionan bien por escrito: su momento favorito del día, la canción que se sabe de memoria, el fin de semana que repetiría. Guarda los temas delicados para cuando estéis en persona.",
+    },
+    {
+      q: "¿De qué hablar con mi novia cuando ya nos lo hemos contado todo?",
+      a: "Nunca está todo contado: las respuestas cambian con los años. Repite una pregunta de hace dos años o elige un tema que evitáis por costumbre.",
+    },
+    {
+      q: "¿Qué preguntas es mejor evitar?",
+      a: "Las que comparan (con ex, con amigas) y aquellas en las que solo aceptarías una respuesta. Una buena pregunta es la que admite cualquier contestación.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-16",
+};

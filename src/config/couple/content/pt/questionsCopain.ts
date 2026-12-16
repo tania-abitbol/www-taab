@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopain: CouplePage = {
+  key: "questions-a-poser-a-son-copain",
+  slug: "perguntas-para-fazer-para-o-namorado",
+  label: "Perguntas para fazer para o namorado",
+  h1: "40 perguntas para fazer para o namorado e ir além do “tudo bem”",
+  metaTitle: "40 perguntas para fazer para o namorado | Bae",
+  description:
+    "40 perguntas para fazer para o namorado: infância, amigos, planos e o namoro de vocês. Separadas por tema, com dicas para ele se abrir.",
+  cover: "coverBoyfriend",
+  intro: [
+    "“Tudo bem?” “Tudo.” Fim da conversa. Para ir além disso, você precisa de uma pergunta específica, daquelas que ele não consegue responder com uma palavra só.",
+    "Estas 40 perguntas partem sempre de algo concreto: uma lembrança, uma pessoa, uma escolha. Fica mais fácil responder, e as respostas saem bem mais interessantes.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "avant-toi",
+      title: "Sobre a vida dele antes de você",
+      items: [
+        "Que tipo de criança você era na escola?",
+        "Qual arte sua a família ainda conta em todo almoço de domingo?",
+        "O que você queria ser quando tinha dez anos?",
+        "Quem era o seu melhor amigo na época, e por onde ele anda?",
+        "Qual foi o primeiro show, jogo ou filme que marcou você?",
+        "O que você aprendeu com o seu pai, ou com quem criou você?",
+        "Qual fase da sua vida você viveria de outro jeito?",
+        "Que lugar da sua infância você queria me mostrar?",
+        "Do que você tinha medo quando era pequeno?",
+        "Do que você mais se orgulhava aos quinze anos?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "aujourdhui",
+      title: "Sobre o momento dele agora",
+      items: [
+        "O que não saiu da sua cabeça esta semana?",
+        "Para qual amigo você liga quando a coisa aperta de verdade?",
+        "O que sempre faz você relaxar?",
+        "O que você mudaria no seu trabalho amanhã mesmo?",
+        "Qual foi a última coisa que emocionou você, nem que seja um pouquinho?",
+        "O que você faz quando eu não estou e nunca faz comigo?",
+        "Sobre o que você conversa com os amigos e nunca comigo?",
+        "Qual é o seu jeito de dizer que está mal sem dizer?",
+        "Para o que você queria ter mais tempo?",
+        "Qual elogio recente fez você ganhar o dia?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Ele responde melhor quando é um jogo",
+      text: "O Bae sorteia as perguntas e escolhe quem responde. Ninguém fica com a sensação de estar numa entrevista de emprego.",
+    },
+    {
+      type: "questions",
+      id: "ambitions",
+      title: "Sobre os sonhos e os planos dele",
+      items: [
+        "Se você pudesse mudar de vida sem correr nenhum risco, o que faria?",
+        "Que projeto você tem guardado na cabeça?",
+        "Como seria o seu dia perfeito, da hora de acordar até a de dormir?",
+        "O que você quer ter construído daqui a dez anos?",
+        "Que habilidade você adoraria dominar?",
+        "Quem você admira, e por que essa pessoa?",
+        "O que é sucesso para você?",
+        "Que viagem você faria se a gente tivesse um mês inteiro?",
+        "Do que você não quer se arrepender de jeito nenhum?",
+        "Você preferia ganhar mais ou ter mais tempo?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "nous",
+      title: "Sobre vocês dois",
+      items: [
+        "Quando você percebeu que a gente era coisa séria?",
+        "O que você achou de mim na primeira noite?",
+        "O que eu faço que deixa a sua vida mais leve?",
+        "O que você não me conta por medo de me magoar?",
+        "Qual é a sua melhor lembrança comigo?",
+        "O que você queria que a gente fizesse mais?",
+        "Quando eu fico com raiva, do que você precisa?",
+        "O que você contou sobre mim para os seus amigos no começo?",
+        "Como você imagina a nossa vida daqui a cinco anos?",
+        "Do que você mais se orgulha no nosso namoro?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "bien-poser",
+      title: "O jeito certo de perguntar",
+      items: [
+        { title: "Escolha o momento", text: "No carro, numa caminhada, cozinhando: lado a lado, a conversa flui melhor do que cara a cara." },
+        { title: "Responda primeiro", text: "Dê a sua resposta antes de esperar a dele. Assim você mostra o quanto dá para se abrir." },
+        { title: "Respeite o silêncio", text: "Se ele estiver pensando, não refaça a pergunta. Muitas vezes, a resposta de verdade vem depois de dez segundos de silêncio." },
+        { title: "Não use contra ele depois", text: "O que ele conta numa noite não pode voltar numa briga. Senão, ele para de responder." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "O presente que vai fazer ele falar",
+      intro: "Com um jogo na mesa, as respostas vêm sozinhas.",
+      items: [
+        { name: "Um jogo de tabuleiro para dois", why: "A revanche da semana passada, com direito a velas. Procure um jogo pensado para duas pessoas, com partidas de menos de meia hora.", photo: "boardGame", partner: "amazon", query: "jogo de tabuleiro 2 jogadores" },
+        { name: "Um caderno de desafios a dois", why: "Um desafio por página, para riscar juntos o ano inteiro. É o fim do “a gente precisa fazer isso um dia”.", photo: "notebook", partner: "amazon", query: "livro de desafios para casal" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Que perguntas fazer para o namorado para testar o amor dele?",
+      a: "Nenhuma pergunta “testa” o amor, e dá para sentir uma pegadinha de longe. Pergunte do que ele gosta no namoro e do que sente falta: você descobre mais, e ele não fica na defensiva.",
+    },
+    {
+      q: "O que fazer quando ele só responde “não sei”?",
+      a: "Deixe a pergunta mais concreta. “O que faz você feliz?” trava. “Qual foi o melhor momento da sua semana?” destrava.",
+    },
+    {
+      q: "Dá para fazer essas perguntas pelo WhatsApp?",
+      a: "Dá, principalmente as de lembranças e planos. As perguntas sobre vocês dois ficam melhores ao vivo.",
+    },
+  ],
+  related: ["questions-a-poser-a-sa-copine", "questions-pour-couple", "questions-coquines-couple"],
+  updated: "2026-12-16",
+};

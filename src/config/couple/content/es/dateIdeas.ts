@@ -1,0 +1,28 @@
+import type { DateIdea } from "../../types";
+
+export const dateIdeas: DateIdea[] = [
+  { title: "La cena a ciegas", text: "Cada uno cocina un plato sin decir cuál. El otro lo prueba con los ojos vendados y adivina los ingredientes.", budget: "petit", place: "maison" },
+  { title: "La noche de preguntas", text: "Teléfonos boca abajo, algo de beber y una pregunta por turnos. Quien esquive una lava los platos.", budget: "gratuit", place: "maison" },
+  { title: "La primera cita, segunda parte", text: "Volved al sitio donde empezó todo o recread el ambiente en casa. Cada uno cuenta su versión de aquella noche.", budget: "petit", place: "dehors" },
+  { title: "Cine en casa con intermedio", text: "Uno elige la película, el otro pone el picoteo, y a mitad hay una pausa de verdad para apostar por el final.", budget: "gratuit", place: "maison" },
+  { title: "El paseo sin destino", text: "En cada cruce, uno de los dos elige izquierda o derecha. Os paráis en el primer sitio que os guste.", budget: "gratuit", place: "dehors" },
+  { title: "El pícnic al atardecer", text: "Una manta, algo de picar y la hora de la puesta de sol consultada antes de salir.", budget: "petit", place: "dehors" },
+  { title: "El torneo de juegos", text: "Tres juegos, un trofeo ridículo y un masaje de diez minutos a cargo de quien pierda.", budget: "gratuit", place: "maison" },
+  { title: "El museo con misión secreta", text: "Cada uno elige en secreto la obra que más se parece al otro. A la salida, comparáis.", budget: "petit", place: "dehors" },
+  { title: "La playlist de vuestra historia", text: "Diez canciones por cabeza, una por recuerdo. Las escucháis en orden y contáis por qué están ahí.", budget: "gratuit", place: "maison" },
+  { title: "Una clase para dos", text: "Cerámica, cocina, cócteles, baile: una hora de ser principiantes a la vez.", budget: "plaisir", place: "dehors" },
+  { title: "Una noche fuera", text: "Una habitación a menos de una hora de casa. Muchas veces basta con cambiar de cama para cambiar de conversación.", budget: "plaisir", place: "dehors" },
+  { title: "El spa casero", text: "Baño o ducha caliente, velas, aceite de masaje y veinte minutos para cada uno sin mirar el reloj.", budget: "petit", place: "maison" },
+  { title: "Del mercado a la cocina", text: "Diez euros cada uno en el mercado, sin poneros de acuerdo. Cocináis con lo que hayáis traído.", budget: "petit", place: "dehors" },
+  { title: "El álbum de fotos", text: "Repasad las fotos del año y quedaos con treinta. Os vais a reír y a recuperar fines de semana olvidados.", budget: "gratuit", place: "maison" },
+  { title: "El amanecer", text: "Madrugón, termo de café y un mirador. El desayuno de después también cuenta como cita.", budget: "gratuit", place: "dehors" },
+  { title: "El restaurante a sorteo", text: "Cada uno escribe tres tipos de cocina en papelitos. Sacáis uno y reserváis en menos de una hora.", budget: "plaisir", place: "dehors" },
+  { title: "La lista de ganas", text: "Escribid cada uno diez cosas que os gustaría hacer este año. Las que coincidan van primero.", budget: "gratuit", place: "maison" },
+  { title: "La cata en casa", text: "Tres chocolates, tres quesos o tres vinos, puntuados a ciegas. El más barato gana más veces de lo que parece.", budget: "petit", place: "maison" },
+  { title: "Turistas en vuestra ciudad", text: "Haced esa visita que recomendáis a todo el mundo y que nunca habéis hecho.", budget: "petit", place: "dehors" },
+  { title: "La noche sin pantallas", text: "Los teléfonos, a un cajón a las nueve. Un juego, un baño, una charla: lo que surja.", budget: "gratuit", place: "maison" },
+  { title: "El karaoke de salón", text: "Un altavoz, la letra en la pantalla y prohibido afinar.", budget: "gratuit", place: "maison" },
+  { title: "La ruta con merienda", text: "Dos horas de caminata con premio en la cima. Elegid el premio antes que la ruta.", budget: "gratuit", place: "dehors" },
+  { title: "El brunch en la cama", text: "Quien se levanta lo prepara todo, quien se queda pone la música. El próximo fin de semana, al revés.", budget: "petit", place: "maison" },
+  { title: "El plan que le da miedo a uno de los dos", text: "Escalada, karts, puenting: uno elige y el otro tiene derecho a veto. Uno solo.", budget: "plaisir", place: "dehors" },
+];

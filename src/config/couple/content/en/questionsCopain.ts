@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopain: CouplePage = {
+  key: "questions-a-poser-a-son-copain",
+  slug: "questions-to-ask-your-boyfriend",
+  label: "Questions to ask your boyfriend",
+  h1: "40 questions to ask your boyfriend to really get him talking",
+  metaTitle: "40 Questions to Ask Your Boyfriend (Fun, Deep, Cute) | Bae",
+  description:
+    "40 questions to ask your boyfriend about his childhood, his friends, his goals, and the two of you. Sorted by topic, with tips on how to ask them.",
+  cover: "coverBoyfriend",
+  intro: [
+    "“How was your day?” “Fine.” End of conversation. If you want more than that, you need a specific question, one he can't answer in a single word.",
+    "These 40 questions all start from something concrete: a memory, a person, a choice. They're easier to answer, and the answers are more interesting.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "avant-toi",
+      title: "About his life before you",
+      items: [
+        "What kind of kid were you in school?",
+        "What story about you does your family bring up every Thanksgiving?",
+        "What did you want to be when you were ten?",
+        "Who was your best friend growing up, and where are they now?",
+        "What's the first concert, game, or movie that really stuck with you?",
+        "What did you learn from your dad, or from whoever raised you?",
+        "Which part of your life would you do differently?",
+        "What place from your childhood would you like to show me?",
+        "What were you scared of as a kid?",
+        "What were you most proud of at fifteen?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "aujourdhui",
+      title: "About his life right now",
+      items: [
+        "What's been on your mind this week?",
+        "Which friend do you call when things are really bad?",
+        "What relaxes you every single time?",
+        "What would you change about your job tomorrow if you could?",
+        "What's the last thing that moved you, even a little?",
+        "What do you do when I'm not around that you never do with me?",
+        "What do you talk about with your friends but never with me?",
+        "How do you let people know you're not okay without saying it?",
+        "What do you wish you had more time for?",
+        "What's a compliment you got recently that really meant something?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "He opens up more when it's a game",
+      text: "Bae draws the questions at random and picks who answers. Nobody feels like they're in a job interview.",
+    },
+    {
+      type: "questions",
+      id: "ambitions",
+      title: "About his dreams and goals",
+      items: [
+        "If you could start a whole new life with zero risk, what would you do?",
+        "What project do you keep in the back of your mind?",
+        "What does your perfect day look like, from waking up to going to bed?",
+        "What do you want to have built ten years from now?",
+        "What skill would you love to master?",
+        "Who do you admire, and why them?",
+        "What does success mean to you?",
+        "If we could travel for a whole month, where would you take us?",
+        "What do you absolutely not want to regret?",
+        "Would you rather make more money or have more time?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "nous",
+      title: "About the two of you",
+      items: [
+        "When did you know we were serious?",
+        "What did you think of me the first night?",
+        "What do I do that makes your life easier?",
+        "What are you afraid to tell me because it might hurt my feelings?",
+        "What's your favorite memory with me?",
+        "What do you wish we did more often?",
+        "When I'm mad, what do you need from me?",
+        "What did you tell your friends about me in the beginning?",
+        "How do you picture our life in five years?",
+        "What makes you proudest about us?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "bien-poser",
+      title: "The art of asking",
+      items: [
+        { title: "Pick your moment", text: "In the car, on a walk, while cooking: it's easier to talk side by side than face to face." },
+        { title: "Go first", text: "Give your own answer before you expect his. It shows how honest you're both going to be." },
+        { title: "Let the silence sit", text: "If he's thinking, don't rephrase. Ten seconds of silence often come right before the real answer." },
+        { title: "Don't use it against him", text: "What he tells you tonight shouldn't come back up in a fight. If it does, he'll stop answering." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Gifts that get him talking",
+      intro: "Put a game on the table and the answers come on their own.",
+      items: [
+        { name: "A two-player board game", why: "The rematch from last week, candles included. Look for one designed for two, with rounds under thirty minutes.", photo: "boardGame", partner: "amazon", query: "two player board games for couples" },
+        { name: "A couples challenge journal", why: "One challenge per page, to check off together all year. A cure for “we should really do that sometime.”", photo: "notebook", partner: "amazon", query: "couples challenge journal" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "What questions can I ask my boyfriend to test his love?",
+      a: "No question can really test love, and people can tell when it's a trap. Ask what he loves about your relationship and what he feels is missing instead. You'll learn more, and he won't get defensive.",
+    },
+    {
+      q: "What if he always says “I don't know”?",
+      a: "Make the question more concrete. “What makes you happy?” is a dead end. “What was the best part of your week?” gets an answer.",
+    },
+    {
+      q: "Can I ask these questions over text?",
+      a: "Yes, especially the ones about memories and dreams. Save the ones about your relationship for when you're together.",
+    },
+  ],
+  related: ["questions-a-poser-a-sa-copine", "questions-pour-couple", "questions-coquines-couple"],
+  updated: "2026-12-16",
+};

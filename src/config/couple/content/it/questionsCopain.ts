@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopain: CouplePage = {
+  key: "questions-a-poser-a-son-copain",
+  slug: "domande-da-fare-al-fidanzato",
+  label: "Domande da fare al fidanzato",
+  h1: "40 domande da fare al fidanzato per farlo parlare davvero",
+  metaTitle: "40 domande da fare al fidanzato, divertenti e serie | Bae",
+  description:
+    "40 domande da fare al tuo ragazzo su infanzia, amici, ambizioni e vita di coppia. Divise per tema, con qualche consiglio per farle bene.",
+  cover: "coverBoyfriend",
+  intro: [
+    "«Tutto bene?» «Sì.» Fine della conversazione. Per ottenere altro serve una domanda precisa, a cui non possa rispondere con una parola sola.",
+    "Queste 40 domande partono tutte da qualcosa di concreto: un ricordo, una persona, una scelta. Rispondere è più facile, e le risposte sono più interessanti.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "avant-toi",
+      title: "Sulla sua vita prima di te",
+      items: [
+        "Che tipo di bambino eri a scuola?",
+        "Quale marachella raccontano ancora i tuoi a ogni pranzo di famiglia?",
+        "Che lavoro volevi fare a dieci anni?",
+        "Chi era il tuo migliore amico di allora, e che fine ha fatto?",
+        "Qual è il primo concerto, film o partita che ti è rimasto impresso?",
+        "Cosa hai imparato da tuo padre, o da chi ti ha cresciuto?",
+        "Quale periodo della tua vita rifaresti in modo diverso?",
+        "In quale posto della tua infanzia vorresti portarmi?",
+        "Di cosa avevi paura da piccolo?",
+        "Di cosa andavi più fiero a quindici anni?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "aujourdhui",
+      title: "Su quello che vive oggi",
+      items: [
+        "Cosa ti è girato per la testa questa settimana?",
+        "Quale amico chiami quando va male sul serio?",
+        "Cosa ti rilassa a colpo sicuro?",
+        "Cosa cambieresti domani stesso del tuo lavoro?",
+        "Qual è l'ultima cosa che ti ha commosso, anche solo un po'?",
+        "Cosa fai quando non ci sono e non fai mai con me?",
+        "Di cosa parli con i tuoi amici e mai con me?",
+        "Come fai capire che stai male senza dirlo?",
+        "Per cosa vorresti avere più tempo?",
+        "Quale complimento ti ha fatto davvero piacere ultimamente?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Se è un gioco, risponde meglio",
+      text: "Bae pesca le domande a caso e decide chi risponde. Nessuno ha l'impressione di fare un colloquio di lavoro.",
+    },
+    {
+      type: "questions",
+      id: "ambitions",
+      title: "Sui suoi desideri e le sue ambizioni",
+      items: [
+        "Se potessi cambiare vita senza rischiare niente, cosa faresti?",
+        "Quale progetto tieni in un angolo della testa?",
+        "Com'è la tua giornata ideale, dal risveglio alla buonanotte?",
+        "Cosa vuoi aver costruito tra dieci anni?",
+        "In cosa ti piacerebbe diventare davvero bravo?",
+        "Chi ammiri, e perché proprio quella persona?",
+        "Cosa significa per te avere successo?",
+        "Che viaggio faresti se partissimo per un mese?",
+        "Cosa non vuoi assolutamente rimpiangere?",
+        "Preferiresti guadagnare di più o avere più tempo?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "nous",
+      title: "Su voi due",
+      items: [
+        "Quando hai capito che tra noi era una cosa seria?",
+        "Cosa hai pensato di me la prima sera?",
+        "Cosa faccio che ti semplifica la vita?",
+        "Cosa non osi dirmi per paura che me la prenda?",
+        "Qual è il tuo ricordo più bello con me?",
+        "Cosa vorresti che facessimo più spesso?",
+        "Quando mi arrabbio, di cosa hai bisogno da parte mia?",
+        "Cosa raccontavi di me ai tuoi amici all'inizio?",
+        "Come immagini la nostra vita tra cinque anni?",
+        "Di cosa vai più fiero nella nostra storia?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "bien-poser",
+      title: "L'arte di fare la domanda",
+      items: [
+        { title: "Scegli il momento", text: "In macchina, a passeggio, ai fornelli: fianco a fianco si parla più facilmente che faccia a faccia." },
+        { title: "Rispondi prima tu", text: "Da' la tua risposta prima di aspettare la sua. Così mostri quanta sincerità ti aspetti." },
+        { title: "Lascia spazio al silenzio", text: "Se ci sta pensando, non riformulare. Spesso la risposta vera arriva dopo dieci secondi di silenzio." },
+        { title: "Non usarla contro di lui", text: "Quello che ti confida una sera non deve rispuntare in una lite. Altrimenti non risponderà più." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Il regalo che lo farà parlare",
+      intro: "Intorno a un gioco, le risposte arrivano da sole.",
+      items: [
+        { name: "Un gioco da tavolo per due", why: "La rivincita della settimana scorsa, candele comprese. Scegline uno pensato per due, con partite sotto la mezz'ora.", photo: "boardGame", partner: "amazon", query: "gioco da tavolo 2 giocatori" },
+        { name: "Un libro di sfide di coppia", why: "Una sfida per pagina, da spuntare insieme tutto l'anno. Per dire addio a «prima o poi dovremmo farlo».", photo: "notebook", partner: "amazon", query: "libro sfide di coppia" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Quali domande fare al fidanzato per capire se ti ama?",
+      a: "Nessuna domanda misura l'amore, e i tranelli si sentono. Chiedigli piuttosto cosa gli piace della vostra storia e cosa gli manca: scoprirai di più, senza metterlo sulla difensiva.",
+    },
+    {
+      q: "Cosa fare se risponde sempre «non lo so»?",
+      a: "Rendi la domanda più concreta. «Cosa ti rende felice?» blocca, «Qual è stato il momento più bello della tua settimana?» sblocca.",
+    },
+    {
+      q: "Si possono fare queste domande per messaggio?",
+      a: "Sì, soprattutto quelle su ricordi e desideri. Quelle sulla vostra coppia tienile per quando siete insieme.",
+    },
+  ],
+  related: ["questions-a-poser-a-sa-copine", "questions-pour-couple", "questions-coquines-couple"],
+  updated: "2026-12-16",
+};

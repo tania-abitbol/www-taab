@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopain: CouplePage = {
+  key: "questions-a-poser-a-son-copain",
+  slug: "fragen-an-den-freund",
+  label: "Fragen an deinen Freund",
+  h1: "40 Fragen an deinen Freund, die ihn wirklich zum Reden bringen",
+  metaTitle: "40 Fragen an deinen Freund: lustig, ernst, intim | Bae",
+  description:
+    "40 Fragen an deinen Freund: über seine Kindheit, seine Freunde, seine Pläne und eure Beziehung. Nach Themen sortiert, mit Tipps zum richtigen Fragen.",
+  cover: "coverBoyfriend",
+  intro: [
+    "„Alles gut?“ „Ja.“ Ende des Gesprächs. Wenn du mehr hören willst, brauchst du eine konkrete Frage, auf die ein einziges Wort nicht reicht.",
+    "Diese 40 Fragen drehen sich immer um etwas Greifbares: eine Erinnerung, einen Menschen, eine Entscheidung. Das macht das Antworten leichter und die Antworten spannender.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "avant-toi",
+      title: "Über sein Leben vor dir",
+      items: [
+        "Was für ein Kind warst du in der Schule?",
+        "Welchen Unsinn von dir erzählen deine Eltern heute noch bei jeder Familienfeier?",
+        "Was wolltest du mit zehn werden?",
+        "Wer war damals dein bester Freund, und was ist aus ihm geworden?",
+        "Welches Konzert, welches Spiel oder welcher Film hat dich als Erstes richtig umgehauen?",
+        "Was hast du von deinem Vater gelernt, oder von dem Menschen, der dich großgezogen hat?",
+        "Welche Zeit in deinem Leben würdest du heute anders angehen?",
+        "Welchen Ort aus deiner Kindheit würdest du mir gern zeigen?",
+        "Wovor hattest du als kleiner Junge Angst?",
+        "Worauf warst du mit fünfzehn am meisten stolz?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "aujourdhui",
+      title: "Über das, was ihn gerade beschäftigt",
+      items: [
+        "Was ist dir diese Woche nicht aus dem Kopf gegangen?",
+        "Welchen Freund rufst du an, wenn es dir wirklich schlecht geht?",
+        "Wobei kannst du garantiert abschalten?",
+        "Was würdest du an deinem Job gleich morgen ändern?",
+        "Was hat dich zuletzt berührt, und sei es nur ein bisschen?",
+        "Was machst du, wenn ich nicht da bin, aber nie mit mir zusammen?",
+        "Worüber redest du mit deinen Freunden, aber nie mit mir?",
+        "Woran merke ich, dass es dir schlecht geht, ohne dass du es sagst?",
+        "Wofür hättest du gern mehr Zeit?",
+        "Über welches Kompliment hast du dich in letzter Zeit richtig gefreut?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Als Spiel antwortet es sich leichter",
+      text: "Bae zieht die Fragen zufällig und bestimmt, wer antwortet. So fühlt sich niemand wie im Vorstellungsgespräch.",
+    },
+    {
+      type: "questions",
+      id: "ambitions",
+      title: "Über seine Wünsche und Pläne",
+      items: [
+        "Wenn du ohne jedes Risiko ein neues Leben anfangen könntest, was würdest du tun?",
+        "Welches Projekt spukt dir schon länger im Kopf herum?",
+        "Wie sieht dein perfekter Tag aus, vom Aufwachen bis zum Einschlafen?",
+        "Was willst du dir in zehn Jahren aufgebaut haben?",
+        "Was würdest du gern richtig gut können?",
+        "Wen bewunderst du, und warum gerade diesen Menschen?",
+        "Was heißt Erfolg für dich?",
+        "Wohin würdest du fahren, wenn wir einen Monat Zeit hätten?",
+        "Was willst du auf keinen Fall irgendwann bereuen?",
+        "Was wäre dir lieber: mehr Geld oder mehr Zeit?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "nous",
+      title: "Über euch zwei",
+      items: [
+        "Wann wusstest du, dass es mit uns etwas Ernstes ist?",
+        "Was hast du am ersten Abend über mich gedacht?",
+        "Womit mache ich dir das Leben leichter?",
+        "Was sagst du mir nicht, weil du Angst hast, mich zu verletzen?",
+        "Was ist deine schönste Erinnerung mit mir?",
+        "Was sollten wir deiner Meinung nach öfter machen?",
+        "Was brauchst du von mir, wenn ich wütend bin?",
+        "Was hast du deinen Freunden am Anfang über mich erzählt?",
+        "Wie stellst du dir unser Leben in fünf Jahren vor?",
+        "Worauf bist du in unserer Beziehung am meisten stolz?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "bien-poser",
+      title: "Die Kunst, richtig zu fragen",
+      items: [
+        { title: "Wähl den richtigen Moment", text: "Im Auto, beim Spazieren, beim Kochen: Seite an Seite redet es sich leichter als von Angesicht zu Angesicht." },
+        { title: "Antworte zuerst", text: "Erzähl deine eigene Antwort, bevor du auf seine wartest. So zeigst du, wie ehrlich es werden darf." },
+        { title: "Halte die Stille aus", text: "Wenn er nachdenkt, formuliere nicht um. Nach zehn Sekunden Schweigen kommt oft die eigentliche Antwort." },
+        { title: "Verwende nichts gegen ihn", text: "Was er dir abends anvertraut, hat im nächsten Streit nichts zu suchen. Sonst antwortet er irgendwann nicht mehr." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Das Geschenk, das ihn zum Reden bringt",
+      intro: "Beim Spielen kommen die Antworten ganz nebenbei.",
+      items: [
+        { name: "Ein Brettspiel für zwei", why: "Die Revanche für letzte Woche, Kerzenlicht inklusive. Nimm ein Spiel, das wirklich für zwei gedacht ist und keine halbe Stunde dauert.", photo: "boardGame", partner: "amazon", query: "brettspiel für 2 personen" },
+        { name: "Ein Challenge-Buch für Paare", why: "Pro Seite eine Aufgabe, das ganze Jahr über zum Abhaken. Schluss mit „Das müssten wir mal machen“.", photo: "notebook", partner: "amazon", query: "challenge buch für paare" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Mit welchen Fragen kann ich testen, ob mein Freund mich liebt?",
+      a: "Liebe lässt sich nicht mit einer Frage testen, und eine Falle spürt man sofort. Frag ihn lieber, was er an eurer Beziehung mag und was ihm fehlt. So erfährst du mehr, und er muss sich nicht verteidigen.",
+    },
+    {
+      q: "Was tun, wenn er immer nur „Weiß nicht“ sagt?",
+      a: "Frag konkreter. Bei „Was macht dich glücklich?“ fällt vielen nichts ein, bei „Was war diese Woche dein schönster Moment?“ schon eher.",
+    },
+    {
+      q: "Kann ich ihm die Fragen auch per WhatsApp schicken?",
+      a: "Ja, vor allem die zu Erinnerungen und Wünschen. Die Fragen über eure Beziehung hebst du dir besser für einen Moment auf, in dem ihr zusammen seid.",
+    },
+  ],
+  related: ["questions-a-poser-a-sa-copine", "questions-pour-couple", "questions-coquines-couple"],
+  updated: "2026-12-16",
+};

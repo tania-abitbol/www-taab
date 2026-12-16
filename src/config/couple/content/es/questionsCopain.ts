@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopain: CouplePage = {
+  key: "questions-a-poser-a-son-copain",
+  slug: "preguntas-para-mi-novio",
+  label: "Preguntas para mi novio",
+  h1: "40 preguntas para hacerle a tu novio y que hable de verdad",
+  metaTitle: "40 preguntas para mi novio: divertidas, serias e íntimas | Bae",
+  description:
+    "40 preguntas para hacerle a tu novio sobre su infancia, sus amigos, sus metas y vuestra relación. Por temas y con trucos para que no conteste «bien».",
+  cover: "coverBoyfriend",
+  intro: [
+    "«¿Qué tal?» «Bien.» Fin de la conversación. Para conseguir algo más hace falta una pregunta concreta, de las que no se contestan con una palabra.",
+    "Estas 40 preguntas parten de algo real: un recuerdo, una persona, una decisión. Así es más fácil responder y las respuestas tienen más miga.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "avant-toi",
+      title: "Sobre su vida antes de ti",
+      items: [
+        "¿Qué tipo de niño eras en el colegio?",
+        "¿Qué trastada tuya siguen contando tus padres en cada comida familiar?",
+        "¿Qué querías ser de mayor cuando tenías diez años?",
+        "¿Quién era tu mejor amigo entonces y qué ha sido de él?",
+        "¿Cuál fue el primer concierto, partido o película que te marcó?",
+        "¿Qué aprendiste de tu padre, o de la persona que te crio?",
+        "¿Qué etapa de tu vida harías de otra manera?",
+        "¿Qué lugar de tu infancia te gustaría enseñarme?",
+        "¿Qué te daba miedo de pequeño?",
+        "¿De qué estabas más orgulloso a los quince años?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "aujourdhui",
+      title: "Sobre su vida ahora",
+      items: [
+        "¿Qué te ha rondado la cabeza esta semana?",
+        "¿A qué amigo llamas cuando las cosas van mal de verdad?",
+        "¿Qué es lo que te relaja siempre, sin fallo?",
+        "¿Qué cambiarías mañana mismo de tu trabajo?",
+        "¿Qué es lo último que te ha emocionado, aunque fuera un poco?",
+        "¿Qué haces cuando no estoy y nunca haces conmigo?",
+        "¿De qué hablas con tus amigos y nunca conmigo?",
+        "¿Cómo dices que estás mal sin decirlo?",
+        "¿Para qué te gustaría tener más tiempo?",
+        "¿Qué cumplido te ha hecho ilusión de verdad últimamente?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Si es un juego, se suelta más",
+      text: "Bae saca las preguntas al azar y decide quién responde. Nadie siente que está en una entrevista de trabajo.",
+    },
+    {
+      type: "questions",
+      id: "ambitions",
+      title: "Sobre sus sueños y sus metas",
+      items: [
+        "Si pudieras cambiar de vida sin arriesgar nada, ¿qué harías?",
+        "¿Qué proyecto tienes guardado en un rincón de la cabeza?",
+        "¿Cómo es tu día ideal, desde que te levantas hasta que te acuestas?",
+        "¿Qué quieres haber construido dentro de diez años?",
+        "¿Qué te gustaría que se te diera realmente bien?",
+        "¿A quién admiras, y por qué a esa persona?",
+        "¿Qué significa para ti que te vaya bien en la vida?",
+        "¿Qué viaje harías si tuviéramos un mes entero?",
+        "¿De qué no quieres arrepentirte por nada del mundo?",
+        "¿Preferirías ganar más dinero o tener más tiempo?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "nous",
+      title: "Sobre vosotros dos",
+      items: [
+        "¿En qué momento supiste que lo nuestro iba en serio?",
+        "¿Qué pensaste de mí la primera noche?",
+        "¿Qué hago yo que te facilita la vida?",
+        "¿Qué no te atreves a decirme por miedo a que me siente mal?",
+        "¿Cuál es tu mejor recuerdo conmigo?",
+        "¿Qué te gustaría que hiciéramos más a menudo?",
+        "Cuando me enfado, ¿qué necesitas que haga?",
+        "¿Qué les contaste de mí a tus amigos al principio?",
+        "¿Cómo ves nuestra vida dentro de cinco años?",
+        "¿De qué estás más orgulloso en nuestra relación?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "bien-poser",
+      title: "El arte de preguntar",
+      items: [
+        { title: "Elige el momento", text: "En el coche, dando un paseo, cocinando: hombro con hombro se habla mejor que cara a cara." },
+        { title: "Responde primero", text: "Da tu respuesta antes de esperar la suya. Así marcas el nivel de sinceridad." },
+        { title: "Aguanta el silencio", text: "Si está pensando, no reformules la pregunta. La respuesta de verdad suele llegar después de diez segundos de silencio." },
+        { title: "No lo uses después", text: "Lo que te cuenta una noche no puede salir en una discusión. Si sale, dejará de contestar." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "El regalo que le hará hablar",
+      intro: "Con un juego delante, las respuestas salen solas.",
+      items: [
+        { name: "Un juego de mesa para dos", why: "La revancha de la semana pasada, velas incluidas. Elige uno pensado para dos jugadores, con partidas de menos de media hora.", photo: "boardGame", partner: "amazon", query: "juego de mesa 2 jugadores" },
+        { name: "Un cuaderno de retos para parejas", why: "Un reto por página, para ir tachando durante el año. Se acabó el «a ver si un día lo hacemos».", photo: "notebook", partner: "amazon", query: "libro de retos para parejas" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "¿Qué preguntas hacerle a mi novio para saber si me quiere?",
+      a: "Ninguna pregunta mide el amor, y las trampas se notan. Pregúntale mejor qué le gusta de vuestra relación y qué echa en falta: sabrás mucho más y no se pondrá a la defensiva.",
+    },
+    {
+      q: "¿Qué hago si siempre contesta «no sé»?",
+      a: "Haz la pregunta más concreta. «¿Qué te hace feliz?» bloquea; «¿cuál ha sido tu mejor momento de la semana?» desbloquea.",
+    },
+    {
+      q: "¿Puedo hacerle estas preguntas por WhatsApp?",
+      a: "Sí, sobre todo las de recuerdos y sueños. Guarda las que hablan de vuestra relación para cuando os veáis en persona.",
+    },
+  ],
+  related: ["questions-a-poser-a-sa-copine", "questions-pour-couple", "questions-coquines-couple"],
+  updated: "2026-12-16",
+};

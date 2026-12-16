@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopine: CouplePage = {
+  key: "questions-a-poser-a-sa-copine",
+  slug: "fragen-an-die-freundin",
+  label: "Fragen an deine Freundin",
+  h1: "40 Fragen an deine Freundin, damit du sie in- und auswendig kennst",
+  metaTitle: "40 Fragen an deine Freundin: originell und ehrlich | Bae",
+  description:
+    "40 Fragen an deine Freundin: was sie mag, was sie berührt, wovon sie träumt und wie sie euch sieht. Für alle, die mehr wollen als „Wie war dein Tag?“.",
+  cover: "coverGirlfriend",
+  intro: [
+    "Jemanden in- und auswendig kennen heißt: wissen, was sie im Restaurant bestellt. Es heißt aber auch wissen, woran sie zweifelt, was sie sich erhofft und was ihr an dir aufgefallen ist.",
+    "Diese 40 Fragen reichen von kleinen Alltagsdetails bis zu den großen Themen. Stell zwei oder drei, hör zu und geh auf ihre Antwort ein, statt gleich zur nächsten Frage zu springen.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "Die kleinen Details",
+      items: [
+        "Was ist deine liebste Zeit am Tag?",
+        "Welcher Geruch bringt dich sofort in deine Kindheit zurück?",
+        "Welches Essen tröstet dich, wenn alles schiefgeht?",
+        "Welche Serie könntest du sofort wieder von vorn anfangen?",
+        "Was kaufst du immer wieder, obwohl du es gar nicht brauchst?",
+        "Was ist deine Jahreszeit, und warum gerade die?",
+        "Welches Kleidungsstück hast du seit Jahren und kannst es einfach nicht wegwerfen?",
+        "Welchen Song kannst du komplett auswendig?",
+        "Welcher kleine Luxus macht dir die größte Freude?",
+        "Was nervt dich an anderen, obwohl du es selbst auch machst?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "Was sie berührt",
+      items: [
+        "Welche liebe Geste von jemandem hast du nie vergessen?",
+        "Wann hast du das Gefühl, dass dir wirklich jemand zuhört?",
+        "Worüber hast du zuletzt Tränen gelacht?",
+        "Wem in deiner Familie fühlst du dich am nächsten?",
+        "Welche Freundin kennt dich besser als ich, und bei welchem Thema?",
+        "Was verletzt dich mehr, als andere ahnen?",
+        "An welchem Ort kannst du ganz du selbst sein?",
+        "Welche Erinnerung macht dir Mut, wenn du an dir zweifelst?",
+        "Was hättest du gern schon viel früher von jemandem gehört?",
+        "Welcher Satz von mir tut dir gut, ohne dass ich es weiß?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Hunderte weitere Fragen, ganz ohne Suchen",
+      text: "Bae sortiert mehr als 500 Fragen nach Themen, von richtig lustig bis ganz intim. Ihr wählt die Stimmung, das Spiel macht den Rest.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "Ihre Träume und Pläne",
+      items: [
+        "Was würdest du tun, wenn du wüsstest, dass es nicht schiefgehen kann?",
+        "Welches Leben hast du dir mit zwanzig ausgemalt, und was ist davon geblieben?",
+        "In welchem Land könntest du ein Jahr lang leben?",
+        "Welche Frau inspiriert dich, ob berühmt oder nicht?",
+        "Was willst du noch lernen, bevor das Jahr zu Ende ist?",
+        "Welchen Traum hast du aufgegeben, weil du dachtest, es sei zu spät?",
+        "Wie sieht das Haus aus, in dem du alt werden möchtest?",
+        "Was sollen die Leute später einmal über dich sagen?",
+        "Was ist der nächste große Schritt, den du gehen willst?",
+        "Was brauchst du dafür, und wie kann ich dir helfen?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "Eure Geschichte",
+      items: [
+        "Was hast du deiner besten Freundin nach unserem ersten Date erzählt?",
+        "Wann hast du gedacht: „Das hier ist anders“?",
+        "Welche kleine Geste von mir soll niemals verschwinden?",
+        "Welches Foto von uns beiden magst du am liebsten?",
+        "Was hat sich durch mich in deinem Leben zum Guten verändert?",
+        "Wo wünschst du dir, dass ich mir mehr Mühe gebe?",
+        "Welches Wochenende zu zweit würdest du morgen sofort wiederholen?",
+        "Was an mir gibt dir Sicherheit?",
+        "Über welche Überraschung würdest du dich wirklich freuen?",
+        "Was wünschst du dir dieses Jahr für uns?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Zuhören zählt mehr als Fragen",
+      items: [
+        { title: "Hak bei einem Detail nach", text: "„Warum gerade das?“ oder „Wie war das?“ zeigt, dass du zugehört hast, und bringt das Gespräch weiter." },
+        { title: "Merk dir eine Antwort", text: "Das Essen, das sie tröstet, die Überraschung, über die sie sich freuen würde: Mach im nächsten Monat etwas daraus." },
+        { title: "Nicht sofort eine Lösung anbieten", text: "Wenn sie dir von einem Zweifel erzählt, frag erst, ob sie einen Rat möchte oder einfach ein offenes Ohr." },
+        { title: "Lass sie zurückfragen", text: "Antworte genauso ehrlich. Sonst geht das Gespräch nur in eine Richtung." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Damit sie merkt, dass du zugehört hast",
+      intro: "Zwei Geschenke, die eure Geschichte erzählen.",
+      items: [
+        { name: "Eine Sofortbildkamera", why: "Klick, das Foto kommt raus und landet am Kühlschrank. Pack am besten gleich einen Ersatzfilm dazu.", photo: "camera", partner: "amazon", query: "sofortbildkamera" },
+        { name: "Ein Ausfüllbuch über euch zwei", why: "Der erste Eindruck, die schönste Erinnerung, das nie Gesagte. Jeder füllt seinen Teil aus, in zehn Jahren lest ihr es wieder.", photo: "book", partner: "amazon", query: "ausfüllbuch für paare unsere geschichte" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Welche Fragen kann ich meiner Freundin per WhatsApp stellen?",
+      a: "Leichte, konkrete Fragen funktionieren gut: ihre liebste Zeit am Tag, der Song, den sie auswendig kann, das Wochenende, das sie wiederholen würde. Heikle Themen hebst du dir für einen Moment zu zweit auf.",
+    },
+    {
+      q: "Worüber reden, wenn man sich schon alles erzählt hat?",
+      a: "Man hat sich nie alles erzählt, denn die Antworten ändern sich mit den Jahren. Stell eine Frage von vor zwei Jahren noch einmal oder nimm ein Thema, um das ihr sonst einen Bogen macht.",
+    },
+    {
+      q: "Welche Fragen sollte ich lieber lassen?",
+      a: "Alle, die vergleichen, ob mit Ex-Beziehungen oder Freundinnen, und alle, bei denen für dich nur eine Antwort richtig ist. Eine Frage ist gut, wenn jede Antwort in Ordnung ist.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-16",
+};

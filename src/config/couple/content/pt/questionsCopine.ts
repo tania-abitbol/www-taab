@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopine: CouplePage = {
+  key: "questions-a-poser-a-sa-copine",
+  slug: "perguntas-para-fazer-para-a-namorada",
+  label: "Perguntas para fazer para a namorada",
+  h1: "40 perguntas para fazer para a namorada e conhecê-la de verdade",
+  metaTitle: "40 perguntas para fazer para a namorada | Bae",
+  description:
+    "40 perguntas para fazer para a namorada: gostos, sentimentos, sonhos e a história de vocês. Para ir além do “como foi o seu dia?”.",
+  cover: "coverGirlfriend",
+  intro: [
+    "Conhecer alguém de verdade é saber o que ela sempre pede no restaurante. É também saber o que deixa ela insegura, o que ela espera da vida e o que já reparou em você.",
+    "Estas 40 perguntas vão dos detalhes do dia a dia aos assuntos que importam. Faça duas ou três, escute e puxe assunto a partir da resposta, em vez de pular para a próxima.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "Os pequenos detalhes",
+      items: [
+        "Qual é a sua hora preferida do dia?",
+        "Que cheiro leva você direto para a infância?",
+        "Que comida consola você quando dá tudo errado?",
+        "Que série você veria de novo desde o começo?",
+        "O que você sempre compra, mesmo sem precisar?",
+        "Você é mais do verão ou do inverno, e por quê?",
+        "Que roupa você guarda há anos e não consegue doar?",
+        "Que música você sabe cantar inteirinha de cor?",
+        "Qual pequeno luxo deixa você mais feliz?",
+        "O que irrita você nos outros e você também faz?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "O que mexe com ela",
+      items: [
+        "Qual foi o gesto de carinho que mais marcou você até hoje?",
+        "O que faz você sentir que alguém está te ouvindo de verdade?",
+        "Qual foi a última coisa que fez você chorar de rir?",
+        "De quem você se sente mais próxima na família?",
+        "Qual amiga conhece você melhor do que eu, e em que assunto?",
+        "O que te machuca mais do que as pessoas imaginam?",
+        "Em que lugar você se sente totalmente você?",
+        "Que lembrança te devolve a confiança quando bate a dúvida?",
+        "O que você queria ter ouvido mais cedo na vida?",
+        "O que eu digo às vezes que te faz bem e eu nem sei?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Centenas de outras perguntas, sem precisar procurar",
+      text: "O Bae tem mais de 500 perguntas separadas por tema, da mais engraçada à mais íntima. Vocês escolhem o clima, o jogo cuida do resto.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "Os sonhos e os planos dela",
+      items: [
+        "O que você faria se tivesse certeza de que ia dar certo?",
+        "Que vida você imaginava ter aos vinte anos, e o que sobrou desse plano?",
+        "Em que país você moraria por um ano?",
+        "Que mulher te inspira, famosa ou não?",
+        "O que você quer aprender até o fim do ano?",
+        "Que sonho você deixou de lado por achar que era tarde demais?",
+        "Como é a casa onde você se imagina envelhecendo?",
+        "Como você gostaria de ser lembrada?",
+        "Qual é o próximo passo que você quer dar na vida?",
+        "Do que você precisa para chegar lá, e como eu posso ajudar?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "A história de vocês",
+      items: [
+        "O que você contou para a sua melhor amiga depois do nosso primeiro encontro?",
+        "Quando você pensou “dessa vez é diferente”?",
+        "Que gesto meu você não quer que acabe nunca?",
+        "Qual é a sua foto preferida de nós dois?",
+        "O que mudou para melhor na sua vida desde que eu cheguei?",
+        "Em que você gostaria que eu me esforçasse mais?",
+        "Que viagem nossa você repetiria amanhã?",
+        "O que em mim te dá segurança?",
+        "Que surpresa deixaria você feliz de verdade?",
+        "O que você espera da gente este ano?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Escutar vale mais que perguntar",
+      items: [
+        { title: "Puxe um detalhe", text: "“Por que essa?” ou “Como foi?” mostra que você prestou atenção e abre espaço para o resto." },
+        { title: "Guarde uma resposta", text: "A comida que consola, a surpresa que ela adoraria: coloque em prática ainda este mês." },
+        { title: "Nada de resolver na hora", text: "Se ela contar uma insegurança, pergunte primeiro se quer um conselho ou só desabafar." },
+        { title: "Deixe ela devolver a pergunta", text: "Responda com a mesma sinceridade. Senão, a conversa fica de mão única." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Para mostrar que você escutou",
+      intro: "Dois presentes que contam a história de vocês.",
+      items: [
+        { name: "Uma câmera instantânea", why: "Clicou, a foto sai na hora e vai direto para a geladeira. Lembre de colocar um pacote de filme junto.", photo: "camera", partner: "amazon", query: "câmera instantânea" },
+        { name: "Um livro “Nós dois” para preencher", why: "A primeira impressão, a melhor lembrança, o que nunca foi dito. Cada um preenche a sua parte, e vocês releem daqui a dez anos.", photo: "book", partner: "amazon", query: "livro para preencher casal nossa história" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Que perguntas fazer para a namorada pelo WhatsApp?",
+      a: "As leves e específicas funcionam bem por mensagem: a hora preferida do dia, a música que ela sabe de cor, a viagem que repetiria. Deixe os assuntos delicados para quando vocês estiverem juntos.",
+    },
+    {
+      q: "Como puxar assunto com a namorada quando parece que já falaram de tudo?",
+      a: "Nunca se falou de tudo: as respostas mudam com os anos. Repita uma pergunta de dois anos atrás ou escolha um tema que vocês evitam por costume.",
+    },
+    {
+      q: "Que perguntas é melhor evitar?",
+      a: "As que comparam (com ex, com amigas) e aquelas em que você só aceita uma resposta. A pergunta é boa quando qualquer resposta é bem-vinda.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-16",
+};

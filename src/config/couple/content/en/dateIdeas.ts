@@ -1,0 +1,28 @@
+import type { DateIdea } from "../../types";
+
+export const dateIdeas: DateIdea[] = [
+  { title: "The blindfolded dinner", text: "Each of you cooks one dish and keeps it secret. The other tastes it blindfolded and guesses the ingredients.", budget: "petit", place: "maison" },
+  { title: "Question night", text: "Phones face down, a drink each, and you take turns asking. Whoever dodges a question does the dishes.", budget: "gratuit", place: "maison" },
+  { title: "Your first date, take two", text: "Go back to where it all started, or recreate it at home. Then each of you tells your version of that night.", budget: "petit", place: "dehors" },
+  { title: "Movie night with an intermission", text: "One of you picks the movie, the other picks the snacks, and you hit pause halfway through to bet on the ending.", budget: "gratuit", place: "maison" },
+  { title: "The walk to nowhere", text: "At every corner, one of you calls left or right. Stop at the first place you both like.", budget: "gratuit", place: "dehors" },
+  { title: "The sunset picnic", text: "A blanket, some good snacks, and a quick look at the sunset time before you head out.", budget: "petit", place: "dehors" },
+  { title: "The game night showdown", text: "Three games, one ridiculous trophy, and the loser owes a ten-minute massage.", budget: "gratuit", place: "maison" },
+  { title: "The secret museum pick", text: "Each of you secretly chooses the artwork that reminds you most of the other. Compare notes on the way out.", budget: "petit", place: "dehors" },
+  { title: "The soundtrack of us", text: "Ten songs each, one per memory. Play them in order and tell the story behind every one.", budget: "gratuit", place: "maison" },
+  { title: "A class for two", text: "Pottery, cooking, cocktails, dancing: spend an hour being beginners together.", budget: "plaisir", place: "dehors" },
+  { title: "A night away", text: "Book a room less than an hour from home. A different bed is often all it takes to have a different conversation.", budget: "plaisir", place: "dehors" },
+  { title: "Spa night at home", text: "A hot bath or shower, candles, massage oil, and twenty minutes each without checking the time.", budget: "petit", place: "maison" },
+  { title: "The farmers market challenge", text: "Ten dollars each and no comparing notes. Then you cook dinner with whatever you both brought back.", budget: "petit", place: "dehors" },
+  { title: "The photo cleanup", text: "Go through this year's photos and keep only thirty. You'll laugh a lot, and rediscover weekends you'd forgotten.", budget: "gratuit", place: "maison" },
+  { title: "The sunrise date", text: "Early alarm, a thermos of coffee, and a good view. Breakfast afterward is part of the date.", budget: "gratuit", place: "dehors" },
+  { title: "Dinner out of a hat", text: "Each of you writes down three cuisines. Draw one and book a table within the hour.", budget: "plaisir", place: "dehors" },
+  { title: "The couple bucket list", text: "Each of you writes ten things you want to do together this year. Anything on both lists goes first.", budget: "gratuit", place: "maison" },
+  { title: "The blind taste test", text: "Three chocolates, three cheeses, or three wines, scored without seeing the labels. The cheapest one wins more often than you'd think.", budget: "petit", place: "maison" },
+  { title: "Tourists in your own town", text: "Do the one thing you always recommend to visitors and have never done yourselves.", budget: "petit", place: "dehors" },
+  { title: "The no-screens night", text: "Phones in a drawer at 8 p.m. A game, a bath, a long talk: see where the evening goes.", budget: "gratuit", place: "maison" },
+  { title: "Living room karaoke", text: "A speaker, lyrics on the TV, and a strict ban on singing in tune.", budget: "gratuit", place: "maison" },
+  { title: "The hike with a treat", text: "Two hours of walking with a reward at the top. Pick the treat before you pick the trail.", budget: "gratuit", place: "dehors" },
+  { title: "Brunch in bed", text: "One of you gets up and makes everything, the other picks the music. Next weekend, you switch.", budget: "petit", place: "maison" },
+  { title: "The one that scares one of you", text: "Rock climbing, go-karts, bungee jumping: one of you picks, the other gets a veto. Just one.", budget: "plaisir", place: "dehors" },
+];

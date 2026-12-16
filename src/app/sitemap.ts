@@ -1,15 +1,23 @@
 import type { MetadataRoute } from "next";
 
 import { SITE_URL } from "~/config/couple/affiliates";
-import { COUPLE_PAGES, couplePath } from "~/config/couple/pages";
+import { LIVE_LOCALES, coupleContent, couplePath, hreflang, hubPath } from "~/config/couple/site";
+
+const languages = (key?: string) => ({
+  languages: Object.fromEntries(Object.entries(hreflang(key)).map(([lang, path]) => [lang, `${SITE_URL}${path}`])),
+});
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const latest = COUPLE_PAGES.map((page) => page.updated).sort().at(-1);
   return [
     { url: `${SITE_URL}/` },
     { url: `${SITE_URL}/creators` },
     { url: `${SITE_URL}/createurs` },
-    { url: `${SITE_URL}/couple`, lastModified: latest },
-    ...COUPLE_PAGES.map((page) => ({ url: `${SITE_URL}${couplePath(page.slug)}`, lastModified: page.updated })),
+    ...LIVE_LOCALES.flatMap((locale) => {
+      const { pages } = coupleContent(locale);
+      return [
+        { url: `${SITE_URL}${hubPath(locale)}`, lastModified: pages.map((page) => page.updated).sort().at(-1), alternates: languages() },
+        ...pages.map((page) => ({ url: `${SITE_URL}${couplePath(locale, page.slug)}`, lastModified: page.updated, alternates: languages(page.key) })),
+      ];
+    }),
   ];
 }

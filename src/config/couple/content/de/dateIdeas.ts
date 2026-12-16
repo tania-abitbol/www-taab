@@ -1,0 +1,28 @@
+import type { DateIdea } from "../../types";
+
+export const dateIdeas: DateIdea[] = [
+  { title: "Das Blind-Dinner", text: "Jeder kocht ein Gericht und verrät nicht, welches. Probiert wird mit verbundenen Augen, die Zutaten werden erraten.", budget: "petit", place: "maison" },
+  { title: "Der Frageabend", text: "Handys umdrehen, zwei Gläser auf den Tisch, dann fragt ihr abwechselnd. Wer ausweicht, macht den Abwasch.", budget: "gratuit", place: "maison" },
+  { title: "Das erste Date, zweiter Teil", text: "Geht dorthin zurück, wo alles angefangen hat, oder baut die Szene zu Hause nach. Jeder erzählt seine Version des Abends.", budget: "petit", place: "dehors" },
+  { title: "Heimkino mit Pause", text: "Einer sucht den Film aus, der andere die Snacks. In der Mitte gibt es eine echte Pause, in der ihr über das Ende spekuliert.", budget: "gratuit", place: "maison" },
+  { title: "Der Spaziergang ohne Ziel", text: "An jeder Kreuzung entscheidet einer von euch: links oder rechts. Ihr bleibt am ersten Ort, der euch gefällt.", budget: "gratuit", place: "dehors" },
+  { title: "Picknick zum Sonnenuntergang", text: "Eine Decke, etwas zum Snacken und ein Blick auf die Uhrzeit, bevor ihr losgeht. Die Sonne wartet nicht.", budget: "petit", place: "dehors" },
+  { title: "Das Spieleturnier", text: "Drei Spiele, ein alberner Pokal, und wer verliert, schuldet zehn Minuten Massage.", budget: "gratuit", place: "maison" },
+  { title: "Museum mit Geheimauftrag", text: "Jeder sucht heimlich das Werk aus, das am besten zum anderen passt. Am Ausgang wird verglichen.", budget: "petit", place: "dehors" },
+  { title: "Die Playlist eurer Geschichte", text: "Zehn Songs pro Person, jeder steht für eine Erinnerung. Ihr hört sie der Reihe nach und erzählt, warum.", budget: "gratuit", place: "maison" },
+  { title: "Ein Kurs zu zweit", text: "Töpfern, Kochen, Cocktails, Tanzen: eine Stunde lang gemeinsam blutige Anfänger sein.", budget: "plaisir", place: "dehors" },
+  { title: "Eine Nacht woanders", text: "Ein Zimmer, keine Stunde von zu Hause entfernt. Ein anderes Bett bringt oft auch andere Gespräche.", budget: "plaisir", place: "dehors" },
+  { title: "Spa im eigenen Bad", text: "Badewanne oder heiße Dusche, Kerzen, Massageöl und zwanzig Minuten für jeden, ohne auf die Uhr zu schauen.", budget: "petit", place: "maison" },
+  { title: "Erst Wochenmarkt, dann Küche", text: "Zehn Euro pro Person, keine Absprachen. Gekocht wird mit dem, was am Ende in den Taschen liegt.", budget: "petit", place: "dehors" },
+  { title: "Der Fotoabend", text: "Geht die Fotos des Jahres durch und behaltet dreißig. Ihr werdet lachen und vergessene Wochenenden wiederfinden.", budget: "gratuit", place: "maison" },
+  { title: "Der Sonnenaufgang", text: "Früher Wecker, Kaffee in der Thermoskanne, schöne Aussicht. Das Frühstück danach gehört zum Date.", budget: "gratuit", place: "dehors" },
+  { title: "Das ausgeloste Restaurant", text: "Jeder schreibt drei Küchen auf Zettel, von vietnamesisch bis schwäbisch. Ihr zieht eine und reserviert sofort.", budget: "plaisir", place: "dehors" },
+  { title: "Eure Bucket List", text: "Jeder schreibt zehn Dinge auf, die ihr dieses Jahr zusammen machen wollt. Was auf beiden Listen steht, kommt zuerst dran.", budget: "gratuit", place: "maison" },
+  { title: "Das Tasting zu Hause", text: "Drei Schokoladen, drei Käse oder drei Weine, blind bewertet. Der günstigste gewinnt öfter, als man denkt.", budget: "petit", place: "maison" },
+  { title: "Touristen in der eigenen Stadt", text: "Macht endlich die Tour, die ihr allen Besuchern empfehlt und selbst nie gemacht habt.", budget: "petit", place: "dehors" },
+  { title: "Der Abend ohne Bildschirm", text: "Um 20 Uhr wandern die Handys in die Schublade. Ein Spiel, ein Bad, ein Gespräch: was sich eben ergibt.", budget: "gratuit", place: "maison" },
+  { title: "Wohnzimmer-Karaoke", text: "Ein Lautsprecher, der Songtext auf dem Bildschirm und striktes Verbot, die Töne zu treffen.", budget: "gratuit", place: "maison" },
+  { title: "Wandern mit Belohnung", text: "Zwei Stunden laufen, oben wartet etwas Leckeres aus dem Rucksack. Sucht erst die Belohnung aus, dann die Route.", budget: "gratuit", place: "dehors" },
+  { title: "Frühstück im Bett", text: "Wer aufsteht, macht alles fertig, wer liegen bleibt, sucht die Musik aus. Nächstes Wochenende wird getauscht.", budget: "petit", place: "maison" },
+  { title: "Etwas, wovor einer von euch Bammel hat", text: "Klettern, Kartfahren, Bungee-Jumping: Einer sucht aus, der andere hat ein Veto. Genau eins.", budget: "plaisir", place: "dehors" },
+];

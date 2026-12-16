@@ -1,0 +1,128 @@
+import type { CouplePage } from "../../types";
+
+export const questionsCopine: CouplePage = {
+  key: "questions-a-poser-a-sa-copine",
+  slug: "domande-da-fare-alla-fidanzata",
+  label: "Domande da fare alla fidanzata",
+  h1: "40 domande da fare alla fidanzata per conoscerla davvero",
+  metaTitle: "40 domande da fare alla fidanzata, originali e sincere | Bae",
+  description:
+    "40 domande da fare alla tua ragazza: i suoi gusti, ciò che la emoziona, i sogni e la vostra storia. Per andare oltre «com'è andata oggi?».",
+  cover: "coverGirlfriend",
+  intro: [
+    "Conoscere bene una persona vuol dire sapere cosa ordina al ristorante. Ma anche cosa la fa dubitare, cosa spera e cosa ha notato di te.",
+    "Queste 40 domande vanno dai dettagli di ogni giorno ai temi che contano. Fanne due o tre, ascolta, e riparti da quello che dice invece di passare subito alla prossima.",
+  ],
+  blocks: [
+    {
+      type: "questions",
+      id: "petits-details",
+      title: "I piccoli dettagli",
+      items: [
+        "Qual è il momento della giornata che preferisci?",
+        "Quale odore ti riporta subito all'infanzia?",
+        "Quale piatto ti consola quando va tutto storto?",
+        "Quale serie ricominceresti dalla prima puntata?",
+        "Cosa compri sempre, anche quando non ti serve?",
+        "Qual è la tua stagione, e perché proprio quella?",
+        "Quale vestito conservi da anni senza riuscire a buttarlo?",
+        "Quale canzone sai a memoria dall'inizio alla fine?",
+        "Quale piccolo lusso ti rende più felice?",
+        "Cosa ti dà fastidio negli altri, ma lo fai anche tu?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "ce-qui-la-touche",
+      title: "Quello che la emoziona",
+      items: [
+        "Qual è il gesto più premuroso che qualcuno abbia fatto per te?",
+        "Cosa ti fa sentire ascoltata?",
+        "Qual è l'ultima cosa che ti ha fatto piangere dal ridere?",
+        "A chi ti senti più vicina nella tua famiglia?",
+        "Quale amica ti conosce meglio di me, e su cosa?",
+        "Cosa ti ferisce più di quanto si immagini?",
+        "In quale posto ti senti completamente te stessa?",
+        "Quale ricordo ti ridà fiducia quando dubiti di te?",
+        "Cosa avresti voluto sentirti dire prima?",
+        "Cosa dico ogni tanto che ti fa stare bene, senza che io lo sappia?",
+      ],
+    },
+    {
+      type: "bae",
+      title: "Altre centinaia, senza doverle cercare",
+      text: "Bae raccoglie più di 500 domande divise per tema, dalle più buffe alle più intime. Voi scegliete l'atmosfera, al resto pensa il gioco.",
+    },
+    {
+      type: "questions",
+      id: "ses-reves",
+      title: "I suoi sogni e progetti",
+      items: [
+        "Cosa faresti se avessi la certezza di non fallire?",
+        "Che vita ti immaginavi a vent'anni, e cosa ne è rimasto?",
+        "In quale paese potresti vivere per un anno?",
+        "Quale donna ti ispira, famosa o no?",
+        "Cosa vuoi imparare entro la fine dell'anno?",
+        "Quale sogno hai messo da parte pensando che fosse troppo tardi?",
+        "Com'è la casa in cui ti vedi invecchiare?",
+        "Cosa ti piacerebbe che si dicesse di te un giorno?",
+        "Qual è il prossimo traguardo che vuoi raggiungere?",
+        "Di cosa hai bisogno per arrivarci, e come posso aiutarti?",
+      ],
+    },
+    {
+      type: "questions",
+      id: "notre-histoire",
+      title: "La vostra storia",
+      items: [
+        "Cosa hai raccontato alla tua migliore amica dopo il nostro primo appuntamento?",
+        "In che momento hai pensato «questa volta è diverso»?",
+        "Quale mio gesto non vorresti mai veder sparire?",
+        "Qual è la tua foto preferita di noi due?",
+        "Cosa ho cambiato in meglio nella tua vita?",
+        "Su cosa vorresti che mi impegnassi di più?",
+        "Quale weekend insieme rifaresti domani?",
+        "Cosa ti rassicura di me?",
+        "Quale sorpresa ti farebbe davvero piacere?",
+        "Cosa ti aspetti da noi quest'anno?",
+      ],
+    },
+    {
+      type: "tips",
+      id: "ecouter",
+      title: "Ascoltare conta più che chiedere",
+      items: [
+        { title: "Riparti da un dettaglio", text: "«Perché proprio quella?» o «Com'era?» fanno capire che hai ascoltato, e aprono il seguito." },
+        { title: "Tieni a mente una risposta", text: "Il piatto che la consola, la sorpresa che le piacerebbe: usale entro il mese." },
+        { title: "Niente soluzioni immediate", text: "Se ti confida un dubbio, chiedile prima se vuole un consiglio o solo essere ascoltata." },
+        { title: "Lascia che ti giri la domanda", text: "Rispondi con la stessa sincerità. Altrimenti lo scambio va in una sola direzione." },
+      ],
+    },
+    {
+      type: "products",
+      id: "offrir",
+      title: "Per dimostrarle che hai ascoltato",
+      intro: "Due regali che raccontano la vostra storia.",
+      items: [
+        { name: "Una fotocamera istantanea", why: "Clic, la foto esce e finisce sul frigo. Ricordati di mettere una ricarica nel pacchetto.", photo: "camera", partner: "amazon", query: "fotocamera istantanea" },
+        { name: "Un libro «Noi due» da compilare", why: "La prima impressione, il ricordo più bello, le cose mai dette. Da riempire ognuno per conto suo e rileggere tra dieci anni.", photo: "book", partner: "amazon", query: "libro da compilare coppia la nostra storia" },
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Quali domande fare alla fidanzata per messaggio?",
+      a: "Quelle leggere e precise funzionano bene in chat: il momento della giornata che preferisce, la canzone che sa a memoria, il weekend che rifarebbe. I temi delicati tienili per quando siete insieme.",
+    },
+    {
+      q: "Come riaccendere la conversazione quando ci si è già detti tutto?",
+      a: "Non ci si è mai detti tutto: le risposte cambiano con gli anni. Rifai una domanda di due anni fa, o scegli un tema che evitate per abitudine.",
+    },
+    {
+      q: "Quali domande è meglio evitare?",
+      a: "Quelle che fanno paragoni (con gli ex, con le amiche) e quelle per cui accetti una sola risposta giusta. Una domanda è riuscita quando ogni risposta va bene.",
+    },
+  ],
+  related: ["questions-a-poser-a-son-copain", "questions-pour-couple", "idees-cadeaux-couple"],
+  updated: "2026-12-16",
+};

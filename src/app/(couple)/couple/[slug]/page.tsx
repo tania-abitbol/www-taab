@@ -1,28 +1,19 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { CoupleArticle } from "~/components/couple/CoupleArticle";
-import { COUPLE_PAGES, couplePath } from "~/config/couple/pages";
+import { articleMetadata } from "~/config/couple/metadata";
+import { coupleContent, findBySlug } from "~/config/couple/site";
+
+type Props = { params: { slug: string } };
 
 export const dynamicParams = false;
 
-export const generateStaticParams = () => COUPLE_PAGES.map((page) => ({ slug: page.slug }));
+export const generateStaticParams = () => coupleContent("fr").pages.map(({ slug }) => ({ slug }));
 
-const find = (slug: string) => COUPLE_PAGES.find((page) => page.slug === slug);
+export const generateMetadata = ({ params }: Props) => articleMetadata("fr", params.slug);
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const page = find(params.slug);
-  if (!page) return {};
-  return {
-    title: { absolute: page.metaTitle },
-    description: page.description,
-    alternates: { canonical: couplePath(page.slug) },
-    openGraph: { title: page.metaTitle, description: page.description, url: couplePath(page.slug), locale: "fr_FR", type: "article", siteName: "TAAB" },
-  };
-}
-
-export default function CoupleSlugPage({ params }: { params: { slug: string } }) {
-  const page = find(params.slug);
+export default function CoupleSlugPage({ params }: Props) {
+  const page = findBySlug("fr", params.slug);
   if (!page) notFound();
-  return <CoupleArticle page={page} />;
+  return <CoupleArticle page={page} locale="fr" />;
 }

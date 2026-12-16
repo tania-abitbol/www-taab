@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 import { trackPageEvent } from "~/components/site/usePageAnalytics";
+import type { CoupleUi } from "~/config/couple/types";
 
 /** Same question for everyone on a given day: both partners open the page and see the same one. */
 const indexForToday = (count: number) => {
@@ -11,7 +12,7 @@ const indexForToday = (count: number) => {
   return day % count;
 };
 
-export const QuestionOfTheDay = ({ questions }: { questions: string[] }) => {
+export const QuestionOfTheDay = ({ questions, ui }: { questions: string[]; ui: CoupleUi }) => {
   // The server cannot know the visitor's day, so the first paint shows a fixed
   // question and the real one replaces it once the page runs in the browser.
   const [index, setIndex] = useState(0);
@@ -48,17 +49,17 @@ export const QuestionOfTheDay = ({ questions }: { questions: string[] }) => {
   return (
     <div className="rounded-3xl bg-black p-6 text-white sm:p-10">
       <p className="mb-4 font-body text-xs font-bold uppercase tracking-[0.16em] text-yellow">
-        {isToday ? "La question du jour" : "Une autre question"}
+        {isToday ? ui.questionOfTheDay : ui.anotherQuestion}
       </p>
       <p aria-live="polite" className="min-h-[6.5rem] font-title text-2xl leading-snug sm:text-4xl sm:leading-tight">
         {question}
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <button type="button" onClick={another} className={`${button} bg-yellow text-black focus-visible:ring-yellow focus-visible:ring-offset-black`}>
-          Une autre question
+          {ui.anotherQuestion}
         </button>
         <button type="button" onClick={copy} className={`${button} border border-white/30 text-white focus-visible:ring-white focus-visible:ring-offset-black`}>
-          {copied ? "Copiée, envoie-la" : "Copier pour l'envoyer"}
+          {copied ? ui.copied : ui.copy}
         </button>
       </div>
     </div>

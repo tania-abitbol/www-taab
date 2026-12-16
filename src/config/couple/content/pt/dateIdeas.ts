@@ -1,0 +1,28 @@
+import type { DateIdea } from "../../types";
+
+export const dateIdeas: DateIdea[] = [
+  { title: "Jantar às cegas", text: "Cada um cozinha um prato sem contar qual é. O outro prova de olhos vendados e tenta adivinhar os ingredientes.", budget: "petit", place: "maison" },
+  { title: "Noite de perguntas", text: "Celulares virados para baixo, uma bebida para cada um e uma pergunta por vez. Quem fugir da resposta lava a louça.", budget: "gratuit", place: "maison" },
+  { title: "O primeiro encontro, parte dois", text: "Voltem ao lugar onde tudo começou ou recriem o cenário em casa. Cada um conta a sua versão daquela noite.", budget: "petit", place: "dehors" },
+  { title: "Cinema em casa com intervalo", text: "Um escolhe o filme, o outro cuida da pipoca. No meio, uma pausa de verdade para apostar no final.", budget: "gratuit", place: "maison" },
+  { title: "Passeio sem destino", text: "A cada esquina, um de vocês escolhe: esquerda ou direita. Parem no primeiro lugar que der vontade.", budget: "gratuit", place: "dehors" },
+  { title: "Piquenique no pôr do sol", text: "Uma canga, uns petiscos e o horário do pôr do sol conferido antes de sair.", budget: "petit", place: "dehors" },
+  { title: "Campeonato de jogos", text: "Três jogos, um troféu ridículo, e quem perder fica devendo dez minutos de massagem.", budget: "gratuit", place: "maison" },
+  { title: "Museu com missão secreta", text: "Cada um escolhe em segredo a obra que mais parece com o outro. Na saída, vocês comparam.", budget: "petit", place: "dehors" },
+  { title: "A playlist da história de vocês", text: "Dez músicas para cada um, uma por lembrança. Escutem na ordem e contem o porquê de cada escolha.", budget: "gratuit", place: "maison" },
+  { title: "Aula a dois", text: "Cerâmica, culinária, drinks, forró: uma hora para começar do zero juntos.", budget: "plaisir", place: "dehors" },
+  { title: "Uma noite fora", text: "Um quarto a menos de uma hora de casa. Às vezes basta mudar de cama para mudar de assunto.", budget: "plaisir", place: "dehors" },
+  { title: "Spa em casa", text: "Banho quente, velas, óleo de massagem e vinte minutos para cada um, sem olhar o relógio.", budget: "petit", place: "maison" },
+  { title: "Da feira para a cozinha", text: "Trinta reais para cada um na feira, sem combinar nada. O jantar sai do que vier nas sacolas.", budget: "petit", place: "dehors" },
+  { title: "O álbum do ano", text: "Revejam as fotos do ano e fiquem só com trinta. Vocês vão rir e reencontrar passeios que já tinham esquecido.", budget: "gratuit", place: "maison" },
+  { title: "Nascer do sol", text: "Despertador cedo, café na garrafa térmica e uma boa vista. A padaria depois faz parte do date.", budget: "gratuit", place: "dehors" },
+  { title: "Restaurante no sorteio", text: "Cada um escreve três tipos de cozinha em papeizinhos. Sorteiem um e reservem na mesma hora.", budget: "plaisir", place: "dehors" },
+  { title: "Lista de vontades", text: "Cada um escreve dez coisas para fazer a dois este ano. As que aparecerem nas duas listas vêm primeiro.", budget: "gratuit", place: "maison" },
+  { title: "Degustação em casa", text: "Três chocolates, três queijos ou três vinhos, com nota às cegas. O mais barato ganha mais vezes do que parece.", budget: "petit", place: "maison" },
+  { title: "Turistas na própria cidade", text: "Façam aquele passeio que vocês indicam para todo mundo e nunca fizeram.", budget: "petit", place: "dehors" },
+  { title: "Noite sem tela", text: "Às 20h, celulares na gaveta. Um jogo, um banho, uma conversa: o que vier.", budget: "gratuit", place: "maison" },
+  { title: "Karaokê na sala", text: "Uma caixa de som, a letra na tela e a proibição de cantar afinado.", budget: "gratuit", place: "maison" },
+  { title: "Trilha com recompensa", text: "Duas horas de caminhada e um lanche gostoso lá em cima. Escolham o lanche antes da trilha.", budget: "gratuit", place: "dehors" },
+  { title: "Café da manhã na cama", text: "Quem levanta prepara tudo, quem fica escolhe a música. No fim de semana seguinte, vocês trocam.", budget: "petit", place: "maison" },
+  { title: "A aventura que dá medo em um dos dois", text: "Escalada, kart, tirolesa: um escolhe, o outro tem direito a um veto. Só um.", budget: "plaisir", place: "dehors" },
+];
