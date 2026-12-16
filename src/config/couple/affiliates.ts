@@ -8,10 +8,10 @@
 
 export const SITE_URL = "https://taabapps.com";
 
-/** Amazon Partenaires tag, e.g. "taab-21". */
-const AMAZON_TAG = "";
+/** Amazon Partenaires tag. */
+const AMAZON_TAG: string = "taab07-21";
 /** Awin publisher id (one for every Awin merchant). */
-const AWIN_PUBLISHER_ID = "";
+const AWIN_PUBLISHER_ID: string = "";
 /** Awin merchant ids, given on each programme's page once accepted. */
 const AWIN_MERCHANTS: Record<string, string> = {
   wonderbox: "",

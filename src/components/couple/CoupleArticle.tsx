@@ -192,6 +192,10 @@ export const CoupleArticle = ({ page }: { page: CouplePage }) => {
             (hasAffiliate
               ? "Certains liens vers des boutiques sont affiliés : si tu achètes, nous touchons une commission, sans surcoût pour toi."
               : "Les liens vers les boutiques ne sont pas sponsorisés.")}
+          {/* Wording required by the Amazon Partenaires agreement, section 5: keep it verbatim. */}
+          {partners.includes("amazon") &&
+            isAffiliated("amazon") &&
+            " En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."}
         </p>
 
         {sections.length > 2 && (
