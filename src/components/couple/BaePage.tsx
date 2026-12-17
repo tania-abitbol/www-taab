@@ -23,7 +23,7 @@ const FEATURES = [
 ];
 
 const FAQ = [
-  { q: "Bae est-elle gratuite ?", a: "Le téléchargement et un premier thème de questions sont gratuits. Les autres thèmes sont inclus dans un abonnement, dont le prix est affiché dans l'application avant l'achat." },
+  { q: "Bae est-elle gratuite ?", a: "Le téléchargement et les premières questions sont gratuits. La suite et les autres thèmes sont inclus dans un abonnement, dont le prix est affiché dans l'application avant l'achat." },
   { q: "Faut-il deux téléphones ?", a: "Non, un seul suffit. Vous jouez côte à côte et vous vous passez le téléphone." },
   { q: "Bae est-elle disponible sur Android ?", a: "Non, Bae existe seulement sur iPhone pour le moment." },
   { q: "En quelles langues peut-on jouer ?", a: "En français, anglais, espagnol, allemand, italien, portugais et turc." },

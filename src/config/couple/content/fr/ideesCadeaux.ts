@@ -4,14 +4,16 @@ export const ideesCadeaux: CouplePage = {
   key: "idees-cadeaux-couple",
   slug: "idees-cadeaux-couple",
   label: "Idées cadeaux pour son couple",
-  h1: "Idées cadeaux pour son couple : 16 cadeaux à vivre à deux",
-  metaTitle: "Idées cadeaux couple : 16 cadeaux à vivre à deux | Bae",
+  h1: "Idées cadeaux pour son couple : 19 cadeaux à vivre à deux",
+  metaTitle: "Cadeau pour couple : 19 idées, de Noël à la Saint-Valentin | Bae",
   description:
-    "16 idées de cadeaux pour son copain ou sa copine, pour jouer, se souvenir, partir ou se retrouver. À Noël, à la Saint-Valentin ou pour votre anniversaire.",
+    "19 idées de cadeaux pour son copain ou sa copine, pour jouer, se souvenir, partir ou se retrouver. À Noël, à la Saint-Valentin ou pour votre anniversaire.",
   cover: "coverGifts",
+  answer:
+    "Un bon cadeau de couple se vit à deux : un jeu de questions pour une soirée, un livre à remplir ensemble pour garder vos souvenirs, un week-end pour changer d'air. À petit budget, une soirée que tu organises de bout en bout touche autant qu'un objet.",
   intro: [
     "Le cadeau dont on se souvient est rarement le plus cher. C'est celui qui dit « j'ai envie de passer du temps avec toi ».",
-    "Voici 16 idées qui se vivent à deux, à offrir à Noël, à la Saint-Valentin ou sans aucune raison. Nous ne les avons pas tous essayés : nous te donnons l'idée, à toi de choisir le modèle.",
+    "Voici 19 idées qui se vivent à deux, à offrir à Noël, à la Saint-Valentin ou sans aucune raison. Nous ne les avons pas toutes essayées : nous te donnons l'idée, à toi de choisir le modèle.",
   ],
   blocks: [
     {
@@ -27,8 +29,8 @@ export const ideesCadeaux: CouplePage = {
     },
     {
       type: "bae",
-      title: "Le cadeau à zéro euro : une partie de Bae",
-      text: "Télécharge Bae avant de l'offrir, et glisse dans la carte « ce soir, on joue ». Plus de 500 questions pour accompagner n'importe quel autre cadeau.",
+      title: "Le petit plus : une partie de Bae",
+      text: "Télécharge Bae avant de l'offrir, et glisse dans la carte « ce soir, on joue ». Les premières questions sont gratuites, les autres sont dans l'abonnement.",
     },
     {
       type: "products",
@@ -64,6 +66,28 @@ export const ideesCadeaux: CouplePage = {
       ],
     },
     {
+      type: "products",
+      id: "saint-valentin",
+      title: "Pour la Saint-Valentin",
+      intro: "Trois idées à ouvrir le 14 février, et à faire durer le reste de l'année.",
+      items: [
+        { name: "Une affiche de rendez-vous à gratter", why: "Une case, une sortie à faire ensemble. De quoi avoir une réponse toute prête à « on fait quoi ce week-end ? ».", photo: "cheers", partner: "amazon", query: "affiche à gratter couple rendez-vous en amoureux" },
+        { name: "Deux bracelets assortis", why: "Un chacun, discret, à porter tous les jours. Mesure vos poignets avant de commander.", photo: "bracelet", partner: "amazon", query: "bracelet couple duo" },
+        { name: "Un dîner à préparer à deux", why: "Un appareil à fondue, deux fourchettes, et personne ne se lève de table. Le restaurant sera complet, pas votre salon.", photo: "dinner", partner: "amazon", query: "appareil à fondue 2 personnes" },
+      ],
+    },
+    {
+      type: "tips",
+      id: "quel-moment",
+      title: "Selon votre histoire",
+      items: [
+        { title: "Ensemble depuis quelques mois", text: "Reste léger : un jeu, un dîner, une sortie. Un bijou gravé ou un long voyage peut mettre la pression trop tôt." },
+        { title: "Ensemble depuis des années", text: "Évite l'objet utile pour la maison. Offre une première fois : un cours, une nuit ailleurs, un jeu qui change vos conversations." },
+        { title: "À distance", text: "Choisis un cadeau qui s'utilise le même soir chacun chez soi, ou le billet pour vous voir. Notre page sur la relation à distance en propose d'autres." },
+        { title: "Cadeau personnalisé", text: "Photo, gravure, carte du ciel : regarde le délai de fabrication avant de payer, et commande plusieurs semaines avant la date." },
+      ],
+    },
+    {
       type: "tips",
       id: "bien-choisir",
       title: "Bien choisir",
@@ -89,5 +113,5 @@ export const ideesCadeaux: CouplePage = {
     },
   ],
   related: ["idees-de-date", "questions-relation-a-distance", "questions-pour-couple"],
-  updated: "2026-12-16",
+  updated: "2026-12-17",
 };
