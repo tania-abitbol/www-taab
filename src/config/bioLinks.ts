@@ -61,7 +61,7 @@ export const BIO_APPS: BioApp[] = [
   {
     id: "bae",
     name: "Bae",
-    line: "Le jeu de couple, maintenant.",
+    line: "Le jeu de couple.",
     detail: "Des questions pour vous deux, sans tourner autour.",
     logo: "/images/bae-logo.svg",
     color: "#D3223E",

@@ -18,7 +18,7 @@ const ArrowMark = ({ color }: { color: string }) => (
 const AppCard = ({ app, source }: { app: BioApp; source: string }) => (
   <a
     href={storeClickPath(app.id, "ios", source)}
-    className="flex min-h-0 flex-1 flex-col rounded-[28px] px-4 pb-4 pt-4 text-white transition-transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14163F] active:translate-y-0"
+    className="flex flex-col rounded-[28px] px-4 pb-4 pt-4 text-white transition-transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14163F] active:translate-y-0"
     style={{ backgroundColor: app.color }}
   >
     <span className="flex items-start justify-between gap-3">
@@ -26,7 +26,7 @@ const AppCard = ({ app, source }: { app: BioApp; source: string }) => (
         <img src={app.logo} alt="" className="h-14 w-14 shrink-0 rounded-2xl object-cover" />
         <span className="min-w-0">
           <h2 className="font-title text-[1.35rem] font-bold leading-tight">{app.name}</h2>
-          <span className="mt-1 block font-body text-sm leading-snug text-white/90">{app.line}</span>
+          <span className="mt-1 block whitespace-nowrap font-body text-sm leading-snug text-white/90">{app.line}</span>
         </span>
       </span>
       <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 font-title text-[11px] font-bold tracking-wide text-white">
@@ -35,7 +35,7 @@ const AppCard = ({ app, source }: { app: BioApp; source: string }) => (
     </span>
     <span className="mt-2 block font-body text-sm leading-snug text-white/90">{app.detail}</span>
     <span
-      className="mt-auto flex h-11 items-center justify-center gap-2 rounded-full bg-white px-3 font-title text-sm font-bold"
+      className="mt-5 flex h-11 items-center justify-center gap-2 rounded-full bg-white px-3 font-title text-sm font-bold"
       style={{ color: app.color }}
     >
       <AppleMark color={app.color} />
@@ -46,14 +46,14 @@ const AppCard = ({ app, source }: { app: BioApp; source: string }) => (
 );
 
 export const BioLanding = ({ source = "direct" }: { source?: string }) => (
-  <main lang="fr" className="mx-auto flex h-[100dvh] w-full max-w-md flex-col overflow-hidden px-5 pb-4 pt-5">
+  <main lang="fr" className="mx-auto flex min-h-[100dvh] w-full max-w-md flex-col px-5 pb-4 pt-5">
     <p className="font-title text-sm font-bold tracking-[0.18em] text-[#14163F]">TAAB</p>
     <h1 className="mt-3 font-title text-[2rem] font-bold leading-none text-[#14163F]">
       Télécharge.
       <span className="mt-1 block">Joue ce soir.</span>
     </h1>
     <p className="mt-2 font-body text-base leading-snug text-[#14163F]/80">Deux jeux gratuits. Un tap, et c&apos;est parti.</p>
-    <div className="mt-4 flex min-h-0 flex-1 flex-col gap-3">
+    <div className="mt-4 flex flex-col gap-3">
       {BIO_APPS.map((app) => (
         <AppCard key={app.id} app={app} source={source} />
       ))}
