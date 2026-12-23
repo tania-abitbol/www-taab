@@ -51,7 +51,7 @@ const PrivacyPolicyForBae = () => (
         Privacy Policy
       </h1>
       <p className="text-sm text-center text-gray-500 mb-8">
-        Last updated: December 2, 2026
+        Last updated: December 23, 2026
       </p>
       <P>
         This policy explains what data the Bae app collects, why, who receives
@@ -99,8 +99,8 @@ const PrivacyPolicyForBae = () => (
           <li>
             For advertising and campaign measurement, and only as described in
             section 4: Apple's advertising identifier (IDFA), your approximate
-            location derived from your IP address, and data about the ads you
-            see and tap.
+            location derived from your IP address and, up to version 5 of the
+            app, data about the ads you see and tap.
           </li>
         </List>
         <P>
@@ -130,12 +130,15 @@ const PrivacyPolicyForBae = () => (
           </li>
           <li>
             <strong>Google Analytics and AppsFlyer</strong> (detailed usage
-            analytics, and measuring which ad campaigns bring new players): your
-            consent where the law requires it (see section 4).
+            analytics, and measuring which ad campaigns bring new players): in
+            Bae 6, never used in the European Economic Area, the United Kingdom
+            and Switzerland. Bae 5 and earlier use them there only with your
+            consent (see section 4).
           </li>
           <li>
-            <strong>Ads</strong> in the free version: your consent for
-            personalized ads. Without it, ads are not personalized.
+            <strong>Ads</strong>, only in the free version of Bae 5 and
+            earlier: your consent for personalized ads. Without it, ads are not
+            personalized. Bae 6 shows no ads.
           </li>
           <li>
             <strong>Answering your messages</strong>: our legitimate interest in
@@ -158,8 +161,9 @@ const PrivacyPolicyForBae = () => (
             </ExtLink>
           </li>
           <li>
-            <strong>Google AdMob</strong> and Google's consent form: ads in the
-            free version, and recording your ad choices.{" "}
+            <strong>Google AdMob</strong> and Google's consent form, only in
+            Bae 5 and earlier: ads in the free version, and recording your ad
+            choices. Bae 6 no longer contains them.{" "}
             <ExtLink href="https://policies.google.com/technologies/partner-sites">
               How Google uses data
             </ExtLink>
@@ -185,33 +189,29 @@ const PrivacyPolicyForBae = () => (
         <P>We do not sell your personal data.</P>
       </Section>
 
-      <Section title="4. Ads, tracking and your choices">
+      <Section title="4. Measurement, tracking and your choices">
         <P>
-          In the European Economic Area, the United Kingdom and Switzerland,
-          Bae shows Google's consent form when you first open the app.
-          Accepting and refusing are equally easy, and Bae works the same
-          either way.
-        </P>
-        <List>
-          <li>
-            If you refuse, Google Analytics and AppsFlyer stay off, and ads are
-            not personalized.
-          </li>
-          <li>
-            You can change your choice at any time from the app's "•••" menu,
-            under your ad choices.
-          </li>
-        </List>
-        <P>
-          Separately, iOS asks whether Bae may track you across other
-          companies' apps and websites. If you refuse, the advertising
-          identifier is not available to Bae or its providers, and ads are not
-          personalized. You can change this in iOS Settings &gt; Privacy &amp;
-          Security &gt; Tracking.
+          <strong>Bae 6.</strong> In the European Economic Area, the United
+          Kingdom and Switzerland, Google Analytics and AppsFlyer stay off, and
+          Bae does not ask to track you. Outside these regions, Google Analytics
+          and AppsFlyer run without the advertising identifier unless you allow
+          tracking when iOS asks. This only serves to learn which ad campaign
+          brought you to the app.
         </P>
         <P>
-          Outside these regions, Google Analytics and AppsFlyer run without the
-          advertising identifier unless you allow tracking in iOS.
+          <strong>Bae 5 and earlier.</strong> In the European Economic Area, the
+          United Kingdom and Switzerland, Google's consent form asks for your
+          choice when you first open the app. If you refuse, Google Analytics
+          and AppsFlyer stay off, and ads are not personalized. You can change
+          your choice at any time from the app's "•••" menu, under your ad
+          choices, or update to Bae 6. Everywhere, iOS also asks whether Bae may
+          track you across other companies' apps and websites. If you refuse,
+          the advertising identifier is not available, and ads are not
+          personalized.
+        </P>
+        <P>
+          You can change your tracking choice at any time in iOS Settings &gt;
+          Privacy &amp; Security &gt; Tracking.
         </P>
       </Section>
 
