@@ -9,7 +9,18 @@ const dir = await mkdtemp(path.join(tmpdir(), "bio-links-"));
 process.env.BIO_LINKS_DIR = dir;
 delete process.env.NETLIFY_BLOBS_CONTEXT;
 
-const { BAE_IG_PATH, BAE_IG_SOURCE, BIO_APPS, BIO_LINKS, storeClickPath, storeDestination } = await import("../src/config/bioLinks.ts");
+const {
+  BAE_IG_PATH,
+  BAE_IG_SOURCE,
+  BIO_APPS,
+  BIO_LINKS,
+  bioPagePath,
+  campaignToken,
+  iosCampaignUrl,
+  sanitizeCampaignToken,
+  storeClickPath,
+  storeDestination,
+} = await import("../src/config/bioLinks.ts");
 const {
   cleanDay,
   eachDate,
@@ -22,7 +33,8 @@ const {
 } = await import("../src/server/bioCounts.ts");
 const { loadReport, recordClick, recordVisit } = await import("../src/server/bioStore.ts");
 
-assert.equal(BIO_APPS[0].id, "bae");
+assert.equal(BIO_APPS[0].id, "truth");
+assert.equal(BIO_APPS[1].id, "bae");
 const truth = BIO_APPS.find((app) => app.id === "truth");
 const bae = BIO_APPS.find((app) => app.id === "bae");
 assert.equal(truth.ios, "https://apps.apple.com/fr/app/v%C3%A9rit%C3%A9-ou-v%C3%A9rit%C3%A9/id6480046704");
@@ -32,6 +44,10 @@ assert.equal(bae.android, null);
 assert.equal(storeDestination("truth", "ios"), truth.ios);
 assert.equal(storeDestination("bae", "android"), null);
 assert.equal(storeClickPath("bae", "ios"), "/go/out?app=bae&store=ios");
+assert.equal(storeClickPath("truth", "ios", "ig"), "/go/out?app=truth&store=ios&src=ig");
+assert.equal(storeClickPath("bae", "ios", "direct"), "/go/out?app=bae&store=ios");
+assert.equal(bioPagePath("tt"), "/liens?src=tt");
+assert.equal(bioPagePath("direct"), "/liens");
 assert.deepEqual(
   Object.values(BIO_LINKS).map((link) => link.path),
   ["/go/ig", "/go/fb", "/go/tt", "/go/yt"],
@@ -39,6 +55,54 @@ assert.deepEqual(
 assert.equal(BAE_IG_SOURCE, "bae-ig");
 assert.equal(BAE_IG_PATH, "/go/bae-ig");
 assert.equal(storeDestination("bae", "ios"), bae.ios);
+
+assert.equal(sanitizeCampaignToken("go_bae-ig<script>"), "go_bae_igscript");
+assert.equal(sanitizeCampaignToken("a".repeat(50)).length, 40);
+assert.equal(campaignToken("ig"), "go_ig");
+assert.equal(campaignToken("fb"), "go_fb");
+assert.equal(campaignToken("tt"), "go_tt");
+assert.equal(campaignToken("yt"), "go_yt");
+assert.equal(campaignToken("direct"), "go_direct");
+assert.equal(campaignToken("bae-ig"), "go_bae_ig");
+assert.equal(campaignToken("nope"), "go_direct");
+assert.equal(campaignToken("ig;drop"), "go_direct");
+assert.equal(
+  iosCampaignUrl("truth", "ig"),
+  "https://apps.apple.com/app/apple-store/id6480046704?pt=128359879&ct=go_ig&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("truth", "fb"),
+  "https://apps.apple.com/app/apple-store/id6480046704?pt=128359879&ct=go_fb&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("truth", "tt"),
+  "https://apps.apple.com/app/apple-store/id6480046704?pt=128359879&ct=go_tt&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("truth", "yt"),
+  "https://apps.apple.com/app/apple-store/id6480046704?pt=128359879&ct=go_yt&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("truth", "direct"),
+  "https://apps.apple.com/app/apple-store/id6480046704?pt=128359879&ct=go_direct&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("bae", "ig"),
+  "https://apps.apple.com/app/apple-store/id1574150149?pt=128359879&ct=go_ig&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("bae", "bae-ig"),
+  "https://apps.apple.com/app/apple-store/id1574150149?pt=128359879&ct=go_bae_ig&mt=8",
+);
+assert.equal(
+  iosCampaignUrl("bae", undefined),
+  "https://apps.apple.com/app/apple-store/id1574150149?pt=128359879&ct=go_direct&mt=8",
+);
+for (const source of ["ig", "fb", "tt", "yt", "direct", "bae-ig", "???", ""]) {
+  const ct = campaignToken(source);
+  assert.match(ct, /^[A-Za-z0-9_]+$/);
+  assert.ok(ct.length <= 40);
+}
 
 assert.equal(parisDate(new Date("2026-11-30T22:30:00Z")), "2026-11-30");
 assert.equal(parisDate(new Date("2026-11-30T23:30:00Z")), "2026-12-01");
