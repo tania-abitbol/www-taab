@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 
-import { BIO_PAGE_PATH, isPlatformSource, type PlatformSource } from "~/config/bioLinks";
+import { bioPagePath, isPlatformSource, type PlatformSource } from "~/config/bioLinks";
 import { BIO_SEEN_COOKIE, isPrefetchRequest, shouldCountVisit } from "~/server/bioCounts";
 import { noStore, setSeenCookie, setSourceCookie } from "~/server/bioHttp";
 import { recordVisit } from "~/server/bioStore";
@@ -19,7 +19,7 @@ const redirect = async (request: Request, source: PlatformSource, count: boolean
       console.error("bio-links");
     }
   }
-  const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
+  const response = NextResponse.redirect(new URL(bioPagePath(source), request.url), 302);
   setSourceCookie(response, source);
   if (counted) setSeenCookie(response, source);
   return noStore(response);
@@ -27,7 +27,7 @@ const redirect = async (request: Request, source: PlatformSource, count: boolean
 
 export async function HEAD(request: Request, context: { params: { source: string } }) {
   if (!isPlatformSource(context.params.source)) return new NextResponse(null, { status: 404 });
-  const response = NextResponse.redirect(new URL(BIO_PAGE_PATH, request.url), 302);
+  const response = NextResponse.redirect(new URL(bioPagePath(context.params.source), request.url), 302);
   setSourceCookie(response, context.params.source);
   return noStore(response);
 }

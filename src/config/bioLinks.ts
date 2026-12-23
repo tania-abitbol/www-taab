@@ -23,6 +23,17 @@ export type BioAppId = (typeof BIO_APP_IDS)[number];
 export const BIO_STORE_IDS = ["ios", "android"] as const;
 export type BioStoreId = (typeof BIO_STORE_IDS)[number];
 
+/** Apple App Store Connect campaign attribution. */
+export const APPLE_PROVIDER_TOKEN = "128359879";
+export const APPLE_MEDIA_TYPE = "8";
+export const APPLE_APP_STORE_IDS: Record<BioAppId, string> = {
+  truth: "6480046704",
+  bae: "1574150149",
+};
+
+export const CAMPAIGN_SOURCES = ["ig", "fb", "tt", "yt", "direct", BAE_IG_SOURCE] as const;
+export type CampaignSource = (typeof CAMPAIGN_SOURCES)[number];
+
 export type BioApp = {
   id: BioAppId;
   name: string;
@@ -38,29 +49,32 @@ export type BioApp = {
 
 export const BIO_APPS: BioApp[] = [
   {
-    id: "bae",
-    name: "Bae",
-    line: "Le jeu de couple.",
-    detail: "Des questions pour se redécouvrir à deux.",
-    logo: "/images/bae-logo.svg",
-    color: "#D3223E",
-    ios: "https://apps.apple.com/fr/app/bae-jeu-de-couple/id1574150149",
-    android: null,
-  },
-  {
     id: "truth",
     name: "Vérité ou Vérité",
-    line: "Des questions pour une soirée entre amis.",
-    detail: "Un téléphone, tout le groupe.",
+    line: "Le party game entre potes.",
+    detail: "Un téléphone, tout le groupe, et les vérités fusent.",
     logo: "/images/vérité-logo.svg",
     color: "#14163F",
     ios: "https://apps.apple.com/fr/app/v%C3%A9rit%C3%A9-ou-v%C3%A9rit%C3%A9/id6480046704",
+    android: null,
+  },
+  {
+    id: "bae",
+    name: "Bae",
+    line: "Le jeu de couple, maintenant.",
+    detail: "Des questions pour vous deux, sans tourner autour.",
+    logo: "/images/bae-logo.svg",
+    color: "#D3223E",
+    ios: "https://apps.apple.com/fr/app/bae-jeu-de-couple/id1574150149",
     android: null,
   },
 ];
 
 export const isPlatformSource = (value: string | undefined | null): value is PlatformSource =>
   value === "ig" || value === "fb" || value === "tt" || value === "yt";
+
+export const isCampaignSource = (value: string | undefined | null): value is CampaignSource =>
+  isPlatformSource(value) || value === "direct" || value === BAE_IG_SOURCE;
 
 export const isBioApp = (value: string | null): value is BioAppId => value === "truth" || value === "bae";
 
@@ -72,4 +86,26 @@ export const storeDestination = (app: BioAppId, store: BioStoreId) => {
   return store === "ios" ? found.ios : found.android;
 };
 
-export const storeClickPath = (app: BioAppId, store: BioStoreId) => `/go/out?app=${app}&store=${store}`;
+/** Apple campaign tokens: letters, digits, underscore, max 40. Hyphens become underscores. */
+export const sanitizeCampaignToken = (value: string) => value.replace(/-/g, "_").replace(/[^A-Za-z0-9_]/g, "").slice(0, 40);
+
+export const campaignToken = (source: string | undefined | null) => {
+  const allowed = isCampaignSource(source) ? source : "direct";
+  const token = sanitizeCampaignToken(`go_${allowed}`);
+  return token || "go_direct";
+};
+
+export const iosCampaignUrl = (app: BioAppId, source: string | undefined | null) => {
+  const id = APPLE_APP_STORE_IDS[app];
+  const ct = campaignToken(source);
+  return `https://apps.apple.com/app/apple-store/id${id}?pt=${APPLE_PROVIDER_TOKEN}&ct=${ct}&mt=${APPLE_MEDIA_TYPE}`;
+};
+
+export const storeClickPath = (app: BioAppId, store: BioStoreId, source?: string | null) => {
+  const params = new URLSearchParams({ app, store });
+  if (isPlatformSource(source)) params.set("src", source);
+  return `/go/out?${params.toString()}`;
+};
+
+export const bioPagePath = (source?: string | null) =>
+  isPlatformSource(source) ? `${BIO_PAGE_PATH}?src=${source}` : BIO_PAGE_PATH;

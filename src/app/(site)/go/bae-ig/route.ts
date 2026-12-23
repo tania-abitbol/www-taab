@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 
-import { BAE_IG_SOURCE, storeDestination } from "~/config/bioLinks";
+import { BAE_IG_SOURCE, iosCampaignUrl } from "~/config/bioLinks";
 import { BIO_SEEN_COOKIE, isPrefetchRequest, shouldCountVisit } from "~/server/bioCounts";
 import { noStore, setSeenCookie } from "~/server/bioHttp";
 import { recordVisit } from "~/server/bioStore";
@@ -9,7 +9,7 @@ import { recordVisit } from "~/server/bioStore";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-const storeUrl = () => storeDestination("bae", "ios");
+const storeUrl = () => iosCampaignUrl("bae", BAE_IG_SOURCE);
 
 const toStore = (target: string, counted: boolean) => {
   const response = NextResponse.redirect(target, 302);
